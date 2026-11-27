@@ -1,0 +1,272 @@
+{
+  "files": [
+    {
+      "path": "processor0/constant/polyMesh/faces",
+      "uncompressed_bytes": 78124811,
+      "compressed_bytes": 27653583,
+      "uncompressed_sha256": "ea2e93953de3321775398c4a252eea3e97fb05337b9ffc36bba87b841190a496"
+    },
+    {
+      "path": "processor0/constant/polyMesh/points",
+      "uncompressed_bytes": 33938436,
+      "compressed_bytes": 30471699,
+      "uncompressed_sha256": "0452128dbbe0fa75e8d8b8c2b118f23555bb31a06ebcf795f37c497ae44f12cf"
+    },
+    {
+      "path": "processor0/constant/polyMesh/pointProcAddressing",
+      "uncompressed_bytes": 5657187,
+      "compressed_bytes": 1959062,
+      "uncompressed_sha256": "464cd883a0bcde0de66fcba8b84b34ecf0cd5877a0af2978a784b0654abb38a7"
+    },
+    {
+      "path": "processor0/constant/polyMesh/cellZones",
+      "uncompressed_bytes": 5030341,
+      "compressed_bytes": 1740173,
+      "uncompressed_sha256": "c21e26d55f31cb44881ddc50a51fab2701932099fc0232da3c26c11f1f4bd5f8"
+    },
+    {
+      "path": "processor0/constant/polyMesh/faceProcAddressing",
+      "uncompressed_bytes": 15531170,
+      "compressed_bytes": 5377255,
+      "uncompressed_sha256": "fedc809cf49206506da097f1d416ef3c30bae6d4765f72391b7a6d802d347733"
+    },
+    {
+      "path": "processor0/constant/polyMesh/neighbour",
+      "uncompressed_bytes": 14572228,
+      "compressed_bytes": 6033222,
+      "uncompressed_sha256": "8baee20d87f7427cbd40476d0b803c5e9a588e0e70b3c9b1794adba7b239e95e"
+    },
+    {
+      "path": "processor0/constant/polyMesh/pointZones",
+      "uncompressed_bytes": 1069,
+      "compressed_bytes": 418,
+      "uncompressed_sha256": "bf8707b8f7790afbe530d4d8bc58ea13ccfa9214923baa41092bed1f719caf60"
+    },
+    {
+      "path": "processor0/constant/polyMesh/cellProcAddressing",
+      "uncompressed_bytes": 5030010,
+      "compressed_bytes": 1740995,
+      "uncompressed_sha256": "bc782401f4f8064e6ca01401a98b844692a5cf42b5d8da61ebeb90e561152c26"
+    },
+    {
+      "path": "processor0/constant/polyMesh/owner",
+      "uncompressed_bytes": 15531248,
+      "compressed_bytes": 3268823,
+      "uncompressed_sha256": "b2ebb4e881cc13076561ea5a5ce679584540f34145b3fbf4047d281ea82929b7"
+    },
+    {
+      "path": "processor0/constant/polyMesh/boundary",
+      "uncompressed_bytes": 5534,
+      "compressed_bytes": 745,
+      "uncompressed_sha256": "e3e33f26ff7a6b0abb2b48950cce12ea788a7df0d7ec833ac633a1cdc53d1f15"
+    },
+    {
+      "path": "processor0/constant/polyMesh/boundaryProcAddressing",
+      "uncompressed_bytes": 1085,
+      "compressed_bytes": 464,
+      "uncompressed_sha256": "cb27f1a4e6baaf14fafd74caa94f9bab28311be18d6851335aa0a05b4d110024"
+    },
+    {
+      "path": "processor1/constant/polyMesh/faces",
+      "uncompressed_bytes": 77689831,
+      "compressed_bytes": 27485499,
+      "uncompressed_sha256": "79c1c734f4a1f9b286d605bee945d6967d9398a54f8a3e2afedbcb63c9b86811"
+    },
+    {
+      "path": "processor1/constant/polyMesh/points",
+      "uncompressed_bytes": 33739164,
+      "compressed_bytes": 30337377,
+      "uncompressed_sha256": "6c981a6f1026bd960b1ba1bdc7b7cfa04742d703a5f2c9af63bdfd424e1e40a0"
+    },
+    {
+      "path": "processor1/constant/polyMesh/pointProcAddressing",
+      "uncompressed_bytes": 5623975,
+      "compressed_bytes": 1946094,
+      "uncompressed_sha256": "27b4ed8ae5fcb02eadd4c12469b20023d2d13fbef32ece381347bc1158fc7cf6"
+    },
+    {
+      "path": "processor1/constant/polyMesh/cellZones",
+      "uncompressed_bytes": 5003489,
+      "compressed_bytes": 1730851,
+      "uncompressed_sha256": "48ef8aae2868b2bdc1be059d59482aaf56c6fc5f619fd16d9cf55024bfa9e8e8"
+    },
+    {
+      "path": "processor1/constant/polyMesh/faceProcAddressing",
+      "uncompressed_bytes": 15444678,
+      "compressed_bytes": 5346249,
+      "uncompressed_sha256": "b4be800dc14459d9967f88f337b24140175715711a39dd11bfadf32591d107ef"
+    },
+    {
+      "path": "processor1/constant/polyMesh/neighbour",
+      "uncompressed_bytes": 14494252,
+      "compressed_bytes": 5992824,
+      "uncompressed_sha256": "f1df725b8239477ac1dbdbd5d1ef02c714d007d341b9b6f47a23e505516b2cb0"
+    },
+    {
+      "path": "processor1/constant/polyMesh/pointZones",
+      "uncompressed_bytes": 1069,
+      "compressed_bytes": 418,
+      "uncompressed_sha256": "bf8707b8f7790afbe530d4d8bc58ea13ccfa9214923baa41092bed1f719caf60"
+    },
+    {
+      "path": "processor1/constant/polyMesh/cellProcAddressing",
+      "uncompressed_bytes": 5003158,
+      "compressed_bytes": 1731175,
+      "uncompressed_sha256": "f91f6beb95f688e05e9b2840a4ed4048f9731fb072c79025a4e67c4b7c7e6538"
+    },
+    {
+      "path": "processor1/constant/polyMesh/owner",
+      "uncompressed_bytes": 15444756,
+      "compressed_bytes": 3249318,
+      "uncompressed_sha256": "b157486e488b5762014d5b047ef264b443be017a75651d539533d2ffd99a8eca"
+    },
+    {
+      "path": "processor1/constant/polyMesh/boundary",
+      "uncompressed_bytes": 5534,
+      "compressed_bytes": 749,
+      "uncompressed_sha256": "028f4330a35f5db71ac94226d0ae0b9c236243d52a2dca36e7bed0767f7591a1"
+    },
+    {
+      "path": "processor1/constant/polyMesh/boundaryProcAddressing",
+      "uncompressed_bytes": 1085,
+      "compressed_bytes": 464,
+      "uncompressed_sha256": "cb27f1a4e6baaf14fafd74caa94f9bab28311be18d6851335aa0a05b4d110024"
+    },
+    {
+      "path": "processor2/constant/polyMesh/faces",
+      "uncompressed_bytes": 78268503,
+      "compressed_bytes": 27759739,
+      "uncompressed_sha256": "4539aba39967e9ee2fbdfc26c8e0f56d236081da258e96e83fb4c4725be365a3"
+    },
+    {
+      "path": "processor2/constant/polyMesh/points",
+      "uncompressed_bytes": 33861564,
+      "compressed_bytes": 30473071,
+      "uncompressed_sha256": "09769d7d79d7968c0f21ebbc2faf818abd8e466ab839638a5e553babc3c35943"
+    },
+    {
+      "path": "processor2/constant/polyMesh/pointProcAddressing",
+      "uncompressed_bytes": 5644375,
+      "compressed_bytes": 1952537,
+      "uncompressed_sha256": "973e0c4abf8f64d707201567f3a3bb09b2f2ef4d5cfa270d936cfca8ab6651f2"
+    },
+    {
+      "path": "processor2/constant/polyMesh/cellZones",
+      "uncompressed_bytes": 5060909,
+      "compressed_bytes": 1750745,
+      "uncompressed_sha256": "8e187cb0b1d47af5f822c85951ac4235f97855a9a2acd4bfd7d9099307d80237"
+    },
+    {
+      "path": "processor2/constant/polyMesh/faceProcAddressing",
+      "uncompressed_bytes": 15560954,
+      "compressed_bytes": 5382515,
+      "uncompressed_sha256": "f05e55b83d174d030765d049d071b25fe5fcb13e7bc3800ada79e3bd03533210"
+    },
+    {
+      "path": "processor2/constant/polyMesh/neighbour",
+      "uncompressed_bytes": 14638264,
+      "compressed_bytes": 6053516,
+      "uncompressed_sha256": "92448381cc28b2b9e31f5cc9b5d2d4a47db6cf8a36ae35d546f35beaaf85e457"
+    },
+    {
+      "path": "processor2/constant/polyMesh/pointZones",
+      "uncompressed_bytes": 1069,
+      "compressed_bytes": 418,
+      "uncompressed_sha256": "bf8707b8f7790afbe530d4d8bc58ea13ccfa9214923baa41092bed1f719caf60"
+    },
+    {
+      "path": "processor2/constant/polyMesh/cellProcAddressing",
+      "uncompressed_bytes": 5060578,
+      "compressed_bytes": 1750576,
+      "uncompressed_sha256": "4e27fc2cbcf2ddf9a3477459644e455eb12a19d1636367531a9f8acf4444e779"
+    },
+    {
+      "path": "processor2/constant/polyMesh/owner",
+      "uncompressed_bytes": 15561032,
+      "compressed_bytes": 3275600,
+      "uncompressed_sha256": "fe716b577ee6a1a6a6e9edc18a82a16cd59199f83fefe589b9db62ffe4a6bcef"
+    },
+    {
+      "path": "processor2/constant/polyMesh/boundary",
+      "uncompressed_bytes": 5258,
+      "compressed_bytes": 719,
+      "uncompressed_sha256": "67f69dd7420d171c99f0581abd23ad767c29dbb107e97833cede1423570ca18d"
+    },
+    {
+      "path": "processor2/constant/polyMesh/boundaryProcAddressing",
+      "uncompressed_bytes": 1081,
+      "compressed_bytes": 461,
+      "uncompressed_sha256": "d9a7633eb68728586eacbacf701cf49d36ad5a4c260002add4b110b903f6b2a1"
+    },
+    {
+      "path": "processor3/constant/polyMesh/faces",
+      "uncompressed_bytes": 78268787,
+      "compressed_bytes": 27706198,
+      "uncompressed_sha256": "4fbfc9f484687e7351cb80d5a509fc805942bf08d2bb049c43b76bcb4989953d"
+    },
+    {
+      "path": "processor3/constant/polyMesh/points",
+      "uncompressed_bytes": 33861708,
+      "compressed_bytes": 30319638,
+      "uncompressed_sha256": "cb28232c2edde171811464c77130b0b4977f560fcde994e4494cde493ca48ab3"
+    },
+    {
+      "path": "processor3/constant/polyMesh/pointProcAddressing",
+      "uncompressed_bytes": 5644399,
+      "compressed_bytes": 1952551,
+      "uncompressed_sha256": "5deefe5f3f8737c2ebf43ed568f3aefe516ce75fd5e7e27ae270f62edaa489e1"
+    },
+    {
+      "path": "processor3/constant/polyMesh/cellZones",
+      "uncompressed_bytes": 5060925,
+      "compressed_bytes": 1750678,
+      "uncompressed_sha256": "d7ec9e74c85539bf57256dcb3616c54283886209b2255e674ca037401d4b9da3"
+    },
+    {
+      "path": "processor3/constant/polyMesh/faceProcAddressing",
+      "uncompressed_bytes": 15561010,
+      "compressed_bytes": 5383080,
+      "uncompressed_sha256": "e425fd4ccfd74e50e04c233662d25f90529dfa48697cdb6fcedf7fb6e55ef7f7"
+    },
+    {
+      "path": "processor3/constant/polyMesh/neighbour",
+      "uncompressed_bytes": 14638312,
+      "compressed_bytes": 6050077,
+      "uncompressed_sha256": "71876f2e75b44da586a5c1ea94701ae73a00dcf575d0ee56d931909107dd0e60"
+    },
+    {
+      "path": "processor3/constant/polyMesh/pointZones",
+      "uncompressed_bytes": 1069,
+      "compressed_bytes": 418,
+      "uncompressed_sha256": "bf8707b8f7790afbe530d4d8bc58ea13ccfa9214923baa41092bed1f719caf60"
+    },
+    {
+      "path": "processor3/constant/polyMesh/cellProcAddressing",
+      "uncompressed_bytes": 5060594,
+      "compressed_bytes": 1750578,
+      "uncompressed_sha256": "0271094db189924b28b2398d732588518c9b47eaa5da0ae223a6f09377e639cc"
+    },
+    {
+      "path": "processor3/constant/polyMesh/owner",
+      "uncompressed_bytes": 15561088,
+      "compressed_bytes": 3275567,
+      "uncompressed_sha256": "17a6587bf5baa39806b117e1137da6ba884924ce2ee24f0485096ef95d1e21e9"
+    },
+    {
+      "path": "processor3/constant/polyMesh/boundary",
+      "uncompressed_bytes": 5258,
+      "compressed_bytes": 698,
+      "uncompressed_sha256": "9895d5d96991535b6af03729dab89fbe2bfe01d960fb436678f7b981cde3d491"
+    },
+    {
+      "path": "processor3/constant/polyMesh/boundaryProcAddressing",
+      "uncompressed_bytes": 1081,
+      "compressed_bytes": 461,
+      "uncompressed_sha256": "d9a7633eb68728586eacbacf701cf49d36ad5a4c260002add4b110b903f6b2a1"
+    }
+  ],
+  "new_mesh_original_bytes": 693201928,
+  "new_mesh_compressed_bytes": 312657298,
+  "source_mesh_unchanged": true,
+  "free_GiB": 1.7812614440917969
+}

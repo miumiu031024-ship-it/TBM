@@ -1,0 +1,27 @@
+{
+  "method": "identical OpenFOAM/MPI runtime; native host execution; transient MPI cases on independent tmpfs; final full fields and samples SHA-verified to workspace",
+  "free_bytes": 1394798592,
+  "tmpfs_free_bytes": 17048952832,
+  "tmpfs_required_extra_bytes": 4294967296,
+  "actual_structure100_bytes": {
+    "B00": 369247214,
+    "C01": 365743785,
+    "C02": 365578687
+  },
+  "inlet_state_proxy_bytes": 387709574.7,
+  "workspace_only_required_bytes": 1799251016.8000002,
+  "delivery_reserve_bytes": 157286400,
+  "sampling_and_inlet_metrics_reserve_bytes": 136314880,
+  "final_guard_bytes": 262144000,
+  "active_solver_workspace_guard_bytes": 314572800,
+  "required_available_bytes": 1331164429.4,
+  "deficit_bytes": 0,
+  "go": true,
+  "output_precision": 12,
+  "double_arithmetic_unchanged": true,
+  "original_data_deletion_allowed": false,
+  "structure100_to200_required_available_bytes": 2310280552.2,
+  "structure100_to200_deficit_bytes": 915481960.1999998,
+  "capacity_estimate_not_measured_inlet_result": true,
+  "user_summary_ja": "構造3ケースの100反復保存後の作業ディスク空きは1.30 GiB。通常の一時メッシュも同じディスクに置く方法では約1.68 GiBが必要だが、独立したRAM一時領域/tmpに15.9 GiBの空きを確認した。既存OpenFOAM・MPIの実行ファイルをハッシュ一致で再利用し、並列メッシュと再構成の一時データを/tmpに置く。最終結果はSHA確認して作業ディスクに保存する。この方法の必要空き見積もりは約1.24 GiB（資料保存と250 MiBの最終余裕を含む）。条件を満たすため、構造比較の後にI01/I02を順番に実行する。"
+}

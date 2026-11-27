@@ -1,0 +1,30 @@
+[
+  {
+    "region": "left",
+    "from_iteration": 1,
+    "to_iteration": 2,
+    "difference_at_to_kg_s": 0.00011379646659602505,
+    "within_0p01_gs_tie_band": false
+  },
+  {
+    "region": "left",
+    "from_iteration": 2,
+    "to_iteration": 3,
+    "difference_at_to_kg_s": -0.0037596121840340856,
+    "within_0p01_gs_tie_band": false
+  },
+  {
+    "region": "right",
+    "from_iteration": 1,
+    "to_iteration": 2,
+    "difference_at_to_kg_s": 0.00011849290617227393,
+    "within_0p01_gs_tie_band": false
+  },
+  {
+    "region": "right",
+    "from_iteration": 2,
+    "to_iteration": 3,
+    "difference_at_to_kg_s": -0.003755738356391621,
+    "within_0p01_gs_tie_band": false
+  }
+]

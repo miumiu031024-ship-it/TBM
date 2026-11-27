@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8",
+  "cadquery": "2.7.0",
+  "python-pptx": "1.0.2",
+  "Pillow": "12.3.0",
+  "docker_image_cpu_memory": "sha256:5c64f40b9d1f439b931f5c2141ee3b9e1c47f0654722aec4eee1136563652cda | 4000000000 | 25769803776",
+  "OpenFOAM": "OpenCFD v2412, double precision"
+}

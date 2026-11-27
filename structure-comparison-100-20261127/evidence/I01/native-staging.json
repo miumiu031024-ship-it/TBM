@@ -1,0 +1,87 @@
+{
+  "case": "I01",
+  "temporary_native_case": "/tmp/tbm-inlet-cases-20261127/I01",
+  "permanent_result_case": "/workspace/scratch/tbm-structure-100-20261127/I01",
+  "input_copy_SHA256_checks": [
+    {
+      "file": "0/nut",
+      "sha256": "9c6e2f59631a3d31fcb61cb46869d8cca0cb1bd849ac35a983df0cf8088df229"
+    },
+    {
+      "file": "0/omega",
+      "sha256": "e8532813bb0971071b5a5b1056ff88cfbdbcd1cd2e4b4f7f9795af6d1a0a6709"
+    },
+    {
+      "file": "0/k",
+      "sha256": "e7690b33ca1270d242f319e7b18bee0facf24cb3e252b5cac75e6b2763ca0936"
+    },
+    {
+      "file": "0/U",
+      "sha256": "8845e4fc5eda3e637136edbcc79203e03bbfb9e16997b0a8b5aebb9d619b8a20"
+    },
+    {
+      "file": "0/p",
+      "sha256": "d8c6c735609204a6e6a80fc9518528fe3ef2bf1446dbc56f3f6f8120f76dd7e4"
+    },
+    {
+      "file": "system/surfaceFeatureExtractDict",
+      "sha256": "09de711fccf601d9c56db63f7a2b80ccedfe44bd036e005a41cad9bf67f97b3c"
+    },
+    {
+      "file": "system/decomposeParDict",
+      "sha256": "a0a1fe93e553f9fb2cd191adf76610879b59546471beeec33a1ce2da8fa8fadf"
+    },
+    {
+      "file": "system/controlDict",
+      "sha256": "8531fff1bcaba489cb9cef2a816524243f70ff008bc3b0aded5cd58ff5aac402"
+    },
+    {
+      "file": "system/snappyHexMeshDict",
+      "sha256": "ad5053327ab4e6553747ccd047e1737a8be2912119ba85ec31f4a223adb21f54"
+    },
+    {
+      "file": "system/controlDict.binaryDecompose",
+      "sha256": "addbe6c3f9de413911908a1c9878e01d36bcb942b7d4301d3e1fecb1c72d6888"
+    },
+    {
+      "file": "system/controlDict.compressedOutput",
+      "sha256": "8531fff1bcaba489cb9cef2a816524243f70ff008bc3b0aded5cd58ff5aac402"
+    },
+    {
+      "file": "system/midchannelProbeLocations",
+      "sha256": "b50818db334b979973ca4ccee92ceda0ed72ed4b230eaa20628a58ecc1225269"
+    },
+    {
+      "file": "system/blockMeshDict",
+      "sha256": "f40579b76dc42fe7ecb4a9a6d1c6ef04bf9d9504f69e649a76108a2a9443f8e0"
+    },
+    {
+      "file": "system/fvSchemes",
+      "sha256": "16bb8bdb4fe8f73bdb0c09e57740b11d7bf77a70784c0242718cdc0cbb0844a6"
+    },
+    {
+      "file": "system/auxOnlyDict",
+      "sha256": "7129fb02a80ffa18c9ba113e6590fb00bfb2089aed82e9d9adc73340dcedd383"
+    },
+    {
+      "file": "system/fvSolution",
+      "sha256": "a8a6b24db6c1b476bad0b5cf5cae7f887916f192dfc500d93f518dba87530326"
+    },
+    {
+      "file": "constant/transportProperties",
+      "sha256": "52f1db806b9e25bd34abd9a7fb21bb556c598dab09fd7db92a642398d3465152"
+    },
+    {
+      "file": "constant/turbulenceProperties",
+      "sha256": "799f1a8d64f7f7ed3062acb01885e506ff37dadb83361882967d47de46c6880a"
+    }
+  ],
+  "input_mesh_source": "/workspace/scratch/tbm-mesh-repair-20261125/B00_R07/constant/polyMesh",
+  "identical_binaries_verified": true,
+  "processes": 4,
+  "calculation_arithmetic": "scalar64,label32",
+  "saved_field_precision": 12,
+  "temporary_case_on_tmpfs": true,
+  "original_inputs_unchanged": true,
+  "temporary_mesh_bytes": 729616980
+}

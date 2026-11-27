@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+python-pptx
+Pillow
+Markdown>=3.7,<4
+cadquery

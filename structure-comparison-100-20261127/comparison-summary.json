@@ -1,0 +1,240 @@
+{
+  "models": [
+    "B00",
+    "C01",
+    "C02"
+  ],
+  "metrics": [
+    {
+      "model": "B00",
+      "iteration": 100,
+      "left_spread_percent": 1.3766479923676658,
+      "center_spread_percent": 0.2564349769844167,
+      "right_spread_percent": 1.2905755558020506,
+      "left_OUT06_minus_OUT01_g_s": 0.011802457060340957,
+      "right_OUT13_minus_OUT18_g_s": 0.0026413285533644776,
+      "common_low_area_lt0p5_mm2": 527.840967851648,
+      "common_low_fraction_lt0p5_percent": 4.068142958421952,
+      "total_pressure_loss_Pa": 3340.0554060211607,
+      "static_pressure_difference_Pa": 3358.0024440084085,
+      "global_mass_imbalance_percent": 0.005118435051017578,
+      "max_outlet_window_range_percent": 4.300947573520159,
+      "window_pressure_range_percent": 85.21516721461849,
+      "model_not_convergence_validated": true
+    },
+    {
+      "model": "C01",
+      "iteration": 100,
+      "left_spread_percent": 1.39957169130899,
+      "center_spread_percent": 0.18822694374525484,
+      "right_spread_percent": 1.3215194203251484,
+      "left_OUT06_minus_OUT01_g_s": 0.03845615728923987,
+      "right_OUT13_minus_OUT18_g_s": 0.03171662056279494,
+      "common_low_area_lt0p5_mm2": 569.3702290332103,
+      "common_low_fraction_lt0p5_percent": 4.38821468785187,
+      "total_pressure_loss_Pa": 3342.1161724840385,
+      "static_pressure_difference_Pa": 3360.0619329798546,
+      "global_mass_imbalance_percent": 0.005451291181463269,
+      "max_outlet_window_range_percent": 4.250836160999804,
+      "window_pressure_range_percent": 85.29795747554884,
+      "model_not_convergence_validated": true
+    },
+    {
+      "model": "C02",
+      "iteration": 100,
+      "left_spread_percent": 1.5245822260547628,
+      "center_spread_percent": 0.2070866194223637,
+      "right_spread_percent": 1.4992890292891614,
+      "left_OUT06_minus_OUT01_g_s": -0.023420698901197023,
+      "right_OUT13_minus_OUT18_g_s": -0.020766714525917787,
+      "common_low_area_lt0p5_mm2": 549.6201569403501,
+      "common_low_fraction_lt0p5_percent": 4.235998165061095,
+      "total_pressure_loss_Pa": 3331.9624826914483,
+      "static_pressure_difference_Pa": 3349.9637031024995,
+      "global_mass_imbalance_percent": 0.004608506749824468,
+      "max_outlet_window_range_percent": 4.380082786909559,
+      "window_pressure_range_percent": 86.12459554198898,
+      "model_not_convergence_validated": true
+    }
+  ],
+  "paired_differences": [
+    {
+      "model": "C01",
+      "metric": "low_fraction_lt_0p5_percentage_points",
+      "region": "ALL",
+      "comparison": "paired iterations50..100 against B00,common-region water mask",
+      "endpoint_difference": 0.3200717294299178,
+      "window_median_difference": 0.35656199174277514,
+      "window_min_difference": 0.31277367696734704,
+      "window_max_difference": 0.3774135702072643,
+      "window_direction": "higher at every saved point"
+    },
+    {
+      "model": "C01",
+      "metric": "low_fraction_lt_0p5_percentage_points",
+      "region": "Water_Xminus",
+      "comparison": "paired iterations50..100 against B00,common-region water mask",
+      "endpoint_difference": 0.408622774465246,
+      "window_median_difference": 0.5066088479339523,
+      "window_min_difference": 0.408622774465246,
+      "window_max_difference": 0.5712379602218238,
+      "window_direction": "higher at every saved point"
+    },
+    {
+      "model": "C01",
+      "metric": "low_fraction_lt_0p5_percentage_points",
+      "region": "Water_Center",
+      "comparison": "paired iterations50..100 against B00,common-region water mask",
+      "endpoint_difference": 0.22528160200250302,
+      "window_median_difference": 0.1793909052982895,
+      "window_min_difference": 0.1710471422611599,
+      "window_max_difference": 0.2357113057989153,
+      "window_direction": "higher at every saved point"
+    },
+    {
+      "model": "C01",
+      "metric": "low_fraction_lt_0p5_percentage_points",
+      "region": "Water_Xplus",
+      "comparison": "paired iterations50..100 against B00,common-region water mask",
+      "endpoint_difference": 0.42095611219939233,
+      "window_median_difference": 0.5230692285249865,
+      "window_min_difference": 0.42095611219939233,
+      "window_max_difference": 0.5751677572625358,
+      "window_direction": "higher at every saved point"
+    },
+    {
+      "model": "C01",
+      "metric": "outlet_spread_percentage_points",
+      "region": "Water_Xminus",
+      "comparison": "paired iterations50..100 against B00",
+      "endpoint_difference": 0.022923698941324178,
+      "window_median_difference": -0.317867498968758,
+      "window_min_difference": -0.485236974163306,
+      "window_max_difference": 0.022923698941324178,
+      "window_direction": "sign changes or tie"
+    },
+    {
+      "model": "C01",
+      "metric": "outlet_spread_percentage_points",
+      "region": "Water_Center",
+      "comparison": "paired iterations50..100 against B00",
+      "endpoint_difference": -0.06820803323916186,
+      "window_median_difference": 0.06784339669045397,
+      "window_min_difference": -0.06820803323916186,
+      "window_max_difference": 0.28047600120588617,
+      "window_direction": "sign changes or tie"
+    },
+    {
+      "model": "C01",
+      "metric": "outlet_spread_percentage_points",
+      "region": "Water_Xplus",
+      "comparison": "paired iterations50..100 against B00",
+      "endpoint_difference": 0.03094386452309772,
+      "window_median_difference": -0.32855914817503207,
+      "window_min_difference": -0.5087870257415759,
+      "window_max_difference": 0.03094386452309772,
+      "window_direction": "sign changes or tie"
+    },
+    {
+      "model": "C01",
+      "metric": "total_pressure_loss_Pa",
+      "region": "ALL",
+      "comparison": "paired iterations50..100 against B00",
+      "endpoint_difference": 2.0607664628778366,
+      "window_median_difference": 2.244114951946358,
+      "window_min_difference": -64.03340655345164,
+      "window_max_difference": 80.97926879786883,
+      "window_direction": "sign changes or tie"
+    },
+    {
+      "model": "C02",
+      "metric": "low_fraction_lt_0p5_percentage_points",
+      "region": "ALL",
+      "comparison": "paired iterations50..100 against B00,common-region water mask",
+      "endpoint_difference": 0.16785520663914255,
+      "window_median_difference": 0.16577004879269364,
+      "window_min_difference": 0.11989657617081662,
+      "window_max_difference": 0.18453646941073387,
+      "window_direction": "higher at every saved point"
+    },
+    {
+      "model": "C02",
+      "metric": "low_fraction_lt_0p5_percentage_points",
+      "region": "Water_Xminus",
+      "comparison": "paired iterations50..100 against B00,common-region water mask",
+      "endpoint_difference": 0.1709544260517868,
+      "window_median_difference": 0.12717341450193853,
+      "window_min_difference": 0.06254430221406793,
+      "window_max_difference": 0.18763290664220555,
+      "window_direction": "higher at every saved point"
+    },
+    {
+      "model": "C02",
+      "metric": "low_fraction_lt_0p5_percentage_points",
+      "region": "Water_Center",
+      "comparison": "paired iterations50..100 against B00,common-region water mask",
+      "endpoint_difference": 0.14392991239048802,
+      "window_median_difference": 0.1793909052982895,
+      "window_min_difference": 0.13350020859407596,
+      "window_max_difference": 0.20650813516896127,
+      "window_direction": "higher at every saved point"
+    },
+    {
+      "model": "C02",
+      "metric": "low_fraction_lt_0p5_percentage_points",
+      "region": "Water_Xplus",
+      "comparison": "paired iterations50..100 against B00,common-region water mask",
+      "endpoint_difference": 0.2125619972491979,
+      "window_median_difference": 0.19380652690368105,
+      "window_min_difference": 0.050014587588046666,
+      "window_max_difference": 0.22089776184720566,
+      "window_direction": "higher at every saved point"
+    },
+    {
+      "model": "C02",
+      "metric": "outlet_spread_percentage_points",
+      "region": "Water_Xminus",
+      "comparison": "paired iterations50..100 against B00",
+      "endpoint_difference": 0.14793423368709702,
+      "window_median_difference": 0.4244724248930627,
+      "window_min_difference": 0.14793423368709702,
+      "window_max_difference": 0.6839814781255784,
+      "window_direction": "higher at every saved point"
+    },
+    {
+      "model": "C02",
+      "metric": "outlet_spread_percentage_points",
+      "region": "Water_Center",
+      "comparison": "paired iterations50..100 against B00",
+      "endpoint_difference": -0.049348357562053,
+      "window_median_difference": 0.019346533457117232,
+      "window_min_difference": -0.049348357562053,
+      "window_max_difference": 0.04569613254560745,
+      "window_direction": "sign changes or tie"
+    },
+    {
+      "model": "C02",
+      "metric": "outlet_spread_percentage_points",
+      "region": "Water_Xplus",
+      "comparison": "paired iterations50..100 against B00",
+      "endpoint_difference": 0.20871347348711078,
+      "window_median_difference": 0.40140806039315846,
+      "window_min_difference": 0.20871347348711078,
+      "window_max_difference": 0.5335807561210997,
+      "window_direction": "higher at every saved point"
+    },
+    {
+      "model": "C02",
+      "metric": "total_pressure_loss_Pa",
+      "region": "ALL",
+      "comparison": "paired iterations50..100 against B00",
+      "endpoint_difference": -8.092923329712448,
+      "window_median_difference": -2.294068215596326,
+      "window_min_difference": -45.608270367765726,
+      "window_max_difference": 35.30250352841904,
+      "window_direction": "sign changes or tie"
+    }
+  ],
+  "area_definition": "Equal-area Fibonacci hemisphere sampling r46.4mm. Common masks intersect model and iteration-valid water regions. Main speed threshold0.5m/s;0.2m/s sensitivity. Window is numerical iterations, not physical time.",
+  "E01_E02_on_hold": true
+}

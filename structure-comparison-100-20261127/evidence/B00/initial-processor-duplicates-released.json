@@ -1,0 +1,11 @@
+{
+  "paths": [
+    "/workspace/scratch/tbm-structure-100-20261127/B00/processor3/20",
+    "/workspace/scratch/tbm-structure-100-20261127/B00/processor0/20",
+    "/workspace/scratch/tbm-structure-100-20261127/B00/processor1/20",
+    "/workspace/scratch/tbm-structure-100-20261127/B00/processor2/20"
+  ],
+  "only_new_redundant_copies": true,
+  "source20_untouched": true,
+  "trigger": "Time21 after all initial fields loaded"
+}

@@ -1,0 +1,10 @@
+{
+  "case": "B00",
+  "free_bytes_before_solver": 1912598528,
+  "estimated_additional_peak_bytes": 1370028515.3999999,
+  "estimated_headroom_bytes": 542570012.6000001,
+  "new_rank20_duplicates_to_release_bytes": 421830148,
+  "temporary_parallel_mesh_compressed_bytes": 312657298,
+  "method": "Only new redundant rank20 copies released after all initial fields loaded at Time21. Existing inputs untouched.",
+  "go": true
+}

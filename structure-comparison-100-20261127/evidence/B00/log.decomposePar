@@ -1,0 +1,93 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _45e7c4a0-20241224 OPENFOAM=2412 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : decomposePar -time 20 -force -noFunctionObjects
+Date   : Nov 27 2026
+Time   : 14:54:19
+Host   : 233e724de3c6
+PID    : 15203
+I/O    : uncollated
+Case   : /workspace/scratch/tbm-structure-100-20261127/B00
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+
+
+Decomposing mesh
+
+Create mesh
+
+Calculating distribution of cells
+Decomposition method scotch [4] (region region0)
+
+Finished decomposition in 8.24 s
+
+Calculating original mesh data
+
+Distributing cells to processors
+
+Distributing faces to processors
+
+Distributing points to processors
+
+Constructing processor meshes
+
+Processor 0
+    Number of cells = 1257269
+    Number of points = 1414063
+    Number of faces shared with processor 1 = 3790
+    Number of processor patches = 1
+    Number of processor faces = 3790
+    Number of boundary faces = 235966
+
+Processor 1
+    Number of cells = 1250556
+    Number of points = 1405760
+    Number of faces shared with processor 0 = 3790
+    Number of processor patches = 1
+    Number of processor faces = 3790
+    Number of boundary faces = 233837
+
+Processor 2
+    Number of cells = 1264911
+    Number of points = 1410860
+    Number of processor patches = 0
+    Number of processor faces = 0
+    Number of boundary faces = 230693
+
+Processor 3
+    Number of cells = 1264915
+    Number of points = 1410866
+    Number of processor patches = 0
+    Number of processor faces = 0
+    Number of boundary faces = 230695
+
+Number of processor faces = 3790
+Max number of cells = 1264915 (0.436890129943% above average 1259412.75)
+Max number of processor patches = 1 (100% above average 0.5)
+Max number of faces between processors = 3790 (100% above average 1895)
+
+Time = 20
+
+Processor 0: field transfer
+Detected additional non-decomposed files in "/workspace/scratch/tbm-structure-100-20261127/B00/20/uniform"
+Processor 1: field transfer
+Detected additional non-decomposed files in "/workspace/scratch/tbm-structure-100-20261127/B00/20/uniform"
+Processor 2: field transfer
+Detected additional non-decomposed files in "/workspace/scratch/tbm-structure-100-20261127/B00/20/uniform"
+Processor 3: field transfer
+Detected additional non-decomposed files in "/workspace/scratch/tbm-structure-100-20261127/B00/20/uniform"
+
+End
+

@@ -1,0 +1,1325 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _45e7c4a0-20241224 OPENFOAM=2412 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : simpleFoam -postProcess -time 20
+Date   : Nov 27 2026
+Time   : 15:33:16
+Host   : 233e724de3c6
+PID    : 111851
+I/O    : uncollated
+Case   : /workspace/scratch/tbm-structure-100-20261127/C01
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 20
+
+
+SIMPLE: no convergence criteria found. Calculations will run for 80 steps.
+
+pressure totalPressurePa:
+    Operating mode: total
+    Not including hydrostatic effects
+
+surfaceFieldValue inlet01Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet01Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet01TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet02Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet02Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet02TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet03Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet03Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet03TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet04Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet04Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet04TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet05Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet05Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet05TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet06Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet06Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet06TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet07Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet07Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet07TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet08Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet08Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet08TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet09Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet09Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet09TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet10Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet10Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet10TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet11Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet11Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet11TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet12Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet12Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet12TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet13Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet13Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet13TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet14Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet14Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet14TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet15Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet15Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet15TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet16Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet16Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet16TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet17Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet17Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet17TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet18Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet18Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet18TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet01Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet01Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet01TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet02Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet02Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet02TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet03Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet03Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet03TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet04Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet04Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet04TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet05Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet05Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet05TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet06Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet06Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet06TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet07Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet07Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet07TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet08Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet08Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet08TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet09Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet09Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet09TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet10Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet10Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet10TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet11Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet11Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet11TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet12Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet12Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet12TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet13Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet13Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet13TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet14Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet14Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet14TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet15Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet15Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet15TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet16Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet16Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet16TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet17Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet17Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet17TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet18Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet18Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet18TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 128
+    For sample set shell_r464 did not found 2166 points out of 100000
+Print missing points by setting the debug flag for cloud
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_01 did not found 2 points out of 256
+Missing points:2((-0.0447388942694 0.00422557045205 -0.001) (-0.0474431077602 0.00491465920269 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_02 did not found 1 points out of 256
+Missing points:1((-0.0460386321086 0.012879836432 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_03 did not found 1 points out of 256
+Missing points:1((-0.0432723550873 0.020480120084 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_04 did not found 2 points out of 256
+Missing points:2((-0.0389787654922 0.0254795249018 -0.001) (-0.0392283286238 0.0274845793859 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_05 did not found 1 points out of 256
+Missing points:1((-0.0340294284158 0.0336803873863 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_06 did not found 2 points out of 256
+Missing points:2((-0.0275840572839 0.0368742331101 -0.001) (-0.0278336204154 0.0388792875942 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_08 did not found 1 points out of 256
+Missing points:1((-0.0132288774615 0.045689591079 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_09 did not found 2 points out of 256
+Missing points:2((-0.0025594867414 0.04640497798 -0.001) (-0.00526370023224 0.0470940667307 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_10 did not found 1 points out of 256
+Missing points:1((0.00282435269474 0.0470940667307 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_11 did not found 2 points out of 256
+Missing points:2((0.0134937434148 0.0450005023284 -0.001) (0.010789529924 0.045689591079 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_12 did not found 2 points out of 256
+Missing points:2((0.0186393767076 0.0409182595736 -0.001) (0.018389813576 0.0429233140577 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_13 did not found 1 points out of 256
+Missing points:1((0.0256438360095 0.0368742331101 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_14 did not found 1 points out of 256
+Missing points:1((0.0315900808783 0.0336803873863 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_15 did not found 1 points out of 256
+Missing points:1((0.0370385442178 0.0254795249018 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_16 did not found 1 points out of 256
+Missing points:1((0.0408330075497 0.020480120084 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_17 did not found 2 points out of 256
+Missing points:2((0.0463034980619 0.0121907476813 -0.001) (0.0435992845711 0.012879836432 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_18 did not found 1 points out of 256
+Missing points:1((0.0450037602227 0.00491465920269 -0.001))
+Sampled set:
+    shell_r464 -> raw
+    root_out_01 -> raw
+    root_out_02 -> raw
+    root_out_03 -> raw
+    root_out_04 -> raw
+    root_out_05 -> raw
+    root_out_06 -> raw
+    root_out_07 -> raw
+    root_out_08 -> raw
+    root_out_09 -> raw
+    root_out_10 -> raw
+    root_out_11 -> raw
+    root_out_12 -> raw
+    root_out_13 -> raw
+    root_out_14 -> raw
+    root_out_15 -> raw
+    root_out_16 -> raw
+    root_out_17 -> raw
+    root_out_18 -> raw
+
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 128
+    For sample set shell_r452 did not found 893 points out of 40000
+Print missing points by setting the debug flag for cloud
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 128
+    For sample set shell_r476 did not found 840 points out of 40000
+Print missing points by setting the debug flag for cloud
+Sampled set:
+    shell_r452 -> raw
+    shell_r476 -> raw
+
+Time = 20
+Reading field p
+
+Reading field U
+
+Reading/calculating face flux field phi
+
+Selecting incompressible transport model Newtonian
+Selecting turbulence model type RAS
+Selecting RAS turbulence model kOmegaSST
+Selecting patchDistMethod meshWave
+RAS
+{
+    RASModel        kOmegaSST;
+    turbulence      on;
+    printCoeffs     on;
+    alphaK1         0.85;
+    alphaK2         1;
+    alphaOmega1     0.5;
+    alphaOmega2     0.856;
+    gamma1          0.555555555556;
+    gamma2          0.44;
+    beta1           0.075;
+    beta2           0.0828;
+    betaStar        0.09;
+    a1              0.31;
+    b1              1;
+    c1              10;
+    F3              false;
+    decayControl    false;
+    kInf            0;
+    omegaInf        0;
+}
+
+No MRF models present
+
+No finite volume options present
+    functionObjects::pressure totalPressurePa writing field: ptPa
+surfaceFieldValue inlet01Flux write:
+    total faces   = 144
+    total area    = 7.02702355697e-06
+
+    sum(inlet01) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet01Pressure write:
+    total faces   = 144
+    total area    = 7.02702355697e-06
+
+    areaAverage(inlet01) of p = 60.3970980886
+
+surfaceFieldValue inlet01TotalPressure write:
+    total faces   = 144
+    total area    = 7.02702355697e-06
+
+    weightedAverage(inlet01) of ptPa = 47283.9248247
+
+surfaceFieldValue inlet02Flux write:
+    total faces   = 140
+    total area    = 7.02622920649e-06
+
+    sum(inlet02) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet02Pressure write:
+    total faces   = 140
+    total area    = 7.02622920649e-06
+
+    areaAverage(inlet02) of p = 63.0401116741
+
+surfaceFieldValue inlet02TotalPressure write:
+    total faces   = 140
+    total area    = 7.02622920649e-06
+
+    weightedAverage(inlet02) of ptPa = 49256.6450797
+
+surfaceFieldValue inlet03Flux write:
+    total faces   = 142
+    total area    = 7.02683158575e-06
+
+    sum(inlet03) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet03Pressure write:
+    total faces   = 142
+    total area    = 7.02683158575e-06
+
+    areaAverage(inlet03) of p = 65.7967047249
+
+surfaceFieldValue inlet03TotalPressure write:
+    total faces   = 142
+    total area    = 7.02683158575e-06
+
+    weightedAverage(inlet03) of ptPa = 51313.2375637
+
+surfaceFieldValue inlet04Flux write:
+    total faces   = 139
+    total area    = 7.02383055089e-06
+
+    sum(inlet04) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet04Pressure write:
+    total faces   = 139
+    total area    = 7.02383055089e-06
+
+    areaAverage(inlet04) of p = 66.8514648237
+
+surfaceFieldValue inlet04TotalPressure write:
+    total faces   = 139
+    total area    = 7.02383055089e-06
+
+    weightedAverage(inlet04) of ptPa = 52102.1943079
+
+surfaceFieldValue inlet05Flux write:
+    total faces   = 148
+    total area    = 7.02675085471e-06
+
+    sum(inlet05) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet05Pressure write:
+    total faces   = 148
+    total area    = 7.02675085471e-06
+
+    areaAverage(inlet05) of p = 67.7919329381
+
+surfaceFieldValue inlet05TotalPressure write:
+    total faces   = 148
+    total area    = 7.02675085471e-06
+
+    weightedAverage(inlet05) of ptPa = 52802.1296798
+
+surfaceFieldValue inlet06Flux write:
+    total faces   = 139
+    total area    = 7.02396488766e-06
+
+    sum(inlet06) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet06Pressure write:
+    total faces   = 139
+    total area    = 7.02396488766e-06
+
+    areaAverage(inlet06) of p = 68.3278339933
+
+surfaceFieldValue inlet06TotalPressure write:
+    total faces   = 139
+    total area    = 7.02396488766e-06
+
+    weightedAverage(inlet06) of ptPa = 53203.7776195
+
+surfaceFieldValue inlet07Flux write:
+    total faces   = 142
+    total area    = 7.02607891864e-06
+
+    sum(inlet07) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet07Pressure write:
+    total faces   = 142
+    total area    = 7.02607891864e-06
+
+    areaAverage(inlet07) of p = 83.495171648
+
+surfaceFieldValue inlet07TotalPressure write:
+    total faces   = 142
+    total area    = 7.02607891864e-06
+
+    weightedAverage(inlet07) of ptPa = 64520.3253163
+
+surfaceFieldValue inlet08Flux write:
+    total faces   = 140
+    total area    = 7.02660493955e-06
+
+    sum(inlet08) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet08Pressure write:
+    total faces   = 140
+    total area    = 7.02660493955e-06
+
+    areaAverage(inlet08) of p = 83.8271523615
+
+surfaceFieldValue inlet08TotalPressure write:
+    total faces   = 140
+    total area    = 7.02660493955e-06
+
+    weightedAverage(inlet08) of ptPa = 64767.7177561
+
+surfaceFieldValue inlet09Flux write:
+    total faces   = 144
+    total area    = 7.02774470275e-06
+
+    sum(inlet09) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet09Pressure write:
+    total faces   = 144
+    total area    = 7.02774470275e-06
+
+    areaAverage(inlet09) of p = 83.2950897689
+
+surfaceFieldValue inlet09TotalPressure write:
+    total faces   = 144
+    total area    = 7.02774470275e-06
+
+    weightedAverage(inlet09) of ptPa = 64369.9735337
+
+surfaceFieldValue inlet10Flux write:
+    total faces   = 144
+    total area    = 7.02702355697e-06
+
+    sum(inlet10) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet10Pressure write:
+    total faces   = 144
+    total area    = 7.02702355697e-06
+
+    areaAverage(inlet10) of p = 83.2246474892
+
+surfaceFieldValue inlet10TotalPressure write:
+    total faces   = 144
+    total area    = 7.02702355697e-06
+
+    weightedAverage(inlet10) of ptPa = 64317.8640082
+
+surfaceFieldValue inlet11Flux write:
+    total faces   = 140
+    total area    = 7.02622920649e-06
+
+    sum(inlet11) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet11Pressure write:
+    total faces   = 140
+    total area    = 7.02622920649e-06
+
+    areaAverage(inlet11) of p = 83.3251907674
+
+surfaceFieldValue inlet11TotalPressure write:
+    total faces   = 140
+    total area    = 7.02622920649e-06
+
+    weightedAverage(inlet11) of ptPa = 64393.3904897
+
+surfaceFieldValue inlet12Flux write:
+    total faces   = 142
+    total area    = 7.02683158575e-06
+
+    sum(inlet12) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet12Pressure write:
+    total faces   = 142
+    total area    = 7.02683158575e-06
+
+    areaAverage(inlet12) of p = 83.3006929476
+
+surfaceFieldValue inlet12TotalPressure write:
+    total faces   = 142
+    total area    = 7.02683158575e-06
+
+    weightedAverage(inlet12) of ptPa = 64374.7303075
+
+surfaceFieldValue inlet13Flux write:
+    total faces   = 139
+    total area    = 7.0238305509e-06
+
+    sum(inlet13) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet13Pressure write:
+    total faces   = 139
+    total area    = 7.0238305509e-06
+
+    areaAverage(inlet13) of p = 66.5545940645
+
+surfaceFieldValue inlet13TotalPressure write:
+    total faces   = 139
+    total area    = 7.0238305509e-06
+
+    weightedAverage(inlet13) of ptPa = 51880.6690637
+
+surfaceFieldValue inlet14Flux write:
+    total faces   = 148
+    total area    = 7.02675085471e-06
+
+    sum(inlet14) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet14Pressure write:
+    total faces   = 148
+    total area    = 7.02675085471e-06
+
+    areaAverage(inlet14) of p = 66.2630515728
+
+surfaceFieldValue inlet14TotalPressure write:
+    total faces   = 148
+    total area    = 7.02675085471e-06
+
+    weightedAverage(inlet14) of ptPa = 51661.2769436
+
+surfaceFieldValue inlet15Flux write:
+    total faces   = 139
+    total area    = 7.02396488766e-06
+
+    sum(inlet15) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet15Pressure write:
+    total faces   = 139
+    total area    = 7.02396488766e-06
+
+    areaAverage(inlet15) of p = 65.0909242546
+
+surfaceFieldValue inlet15TotalPressure write:
+    total faces   = 139
+    total area    = 7.02396488766e-06
+
+    weightedAverage(inlet15) of ptPa = 50788.3924784
+
+surfaceFieldValue inlet16Flux write:
+    total faces   = 142
+    total area    = 7.02607891864e-06
+
+    sum(inlet16) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet16Pressure write:
+    total faces   = 142
+    total area    = 7.02607891864e-06
+
+    areaAverage(inlet16) of p = 64.139369665
+
+surfaceFieldValue inlet16TotalPressure write:
+    total faces   = 142
+    total area    = 7.02607891864e-06
+
+    weightedAverage(inlet16) of ptPa = 50077.0073743
+
+surfaceFieldValue inlet17Flux write:
+    total faces   = 140
+    total area    = 7.02660493955e-06
+
+    sum(inlet17) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet17Pressure write:
+    total faces   = 140
+    total area    = 7.02660493955e-06
+
+    areaAverage(inlet17) of p = 62.0395246947
+
+surfaceFieldValue inlet17TotalPressure write:
+    total faces   = 140
+    total area    = 7.02660493955e-06
+
+    weightedAverage(inlet17) of ptPa = 48509.7691643
+
+surfaceFieldValue inlet18Flux write:
+    total faces   = 144
+    total area    = 7.02774470337e-06
+
+    sum(inlet18) of phi = -1.71237758794e-05
+
+surfaceFieldValue inlet18Pressure write:
+    total faces   = 144
+    total area    = 7.02774470337e-06
+
+    areaAverage(inlet18) of p = 59.1161416622
+
+surfaceFieldValue inlet18TotalPressure write:
+    total faces   = 144
+    total area    = 7.02774470337e-06
+
+    weightedAverage(inlet18) of ptPa = 46327.6193438
+
+surfaceFieldValue outlet01Flux write:
+    total faces   = 144
+    total area    = 7.02774470275e-06
+
+    sum(outlet01) of phi = 1.86673053257e-05
+
+surfaceFieldValue outlet01Pressure write:
+    total faces   = 144
+    total area    = 7.02774470275e-06
+
+    areaAverage(outlet01) of p = 0
+
+surfaceFieldValue outlet01TotalPressure write:
+    total faces   = 144
+    total area    = 7.02774470275e-06
+
+    weightedAverage(outlet01) of ptPa = 3053.10707342
+
+surfaceFieldValue outlet02Flux write:
+    total faces   = 140
+    total area    = 7.02660493955e-06
+
+    sum(outlet02) of phi = 1.77541130897e-05
+
+surfaceFieldValue outlet02Pressure write:
+    total faces   = 140
+    total area    = 7.02660493955e-06
+
+    areaAverage(outlet02) of p = 0
+
+surfaceFieldValue outlet02TotalPressure write:
+    total faces   = 140
+    total area    = 7.02660493955e-06
+
+    weightedAverage(outlet02) of ptPa = 2737.84424491
+
+surfaceFieldValue outlet03Flux write:
+    total faces   = 142
+    total area    = 7.02607891864e-06
+
+    sum(outlet03) of phi = 1.71014265568e-05
+
+surfaceFieldValue outlet03Pressure write:
+    total faces   = 142
+    total area    = 7.02607891864e-06
+
+    areaAverage(outlet03) of p = 0
+
+surfaceFieldValue outlet03TotalPressure write:
+    total faces   = 142
+    total area    = 7.02607891864e-06
+
+    weightedAverage(outlet03) of ptPa = 2528.33713654
+
+surfaceFieldValue outlet04Flux write:
+    total faces   = 139
+    total area    = 7.02396488766e-06
+
+    sum(outlet04) of phi = 1.67103125175e-05
+
+surfaceFieldValue outlet04Pressure write:
+    total faces   = 139
+    total area    = 7.02396488766e-06
+
+    areaAverage(outlet04) of p = 0
+
+surfaceFieldValue outlet04TotalPressure write:
+    total faces   = 139
+    total area    = 7.02396488766e-06
+
+    weightedAverage(outlet04) of ptPa = 2412.13413009
+
+surfaceFieldValue outlet05Flux write:
+    total faces   = 148
+    total area    = 7.02675085471e-06
+
+    sum(outlet05) of phi = 1.64178911711e-05
+
+surfaceFieldValue outlet05Pressure write:
+    total faces   = 148
+    total area    = 7.02675085471e-06
+
+    areaAverage(outlet05) of p = 0
+
+surfaceFieldValue outlet05TotalPressure write:
+    total faces   = 148
+    total area    = 7.02675085471e-06
+
+    weightedAverage(outlet05) of ptPa = 2327.92814538
+
+surfaceFieldValue outlet06Flux write:
+    total faces   = 139
+    total area    = 7.02383055089e-06
+
+    sum(outlet06) of phi = 1.63603951237e-05
+
+surfaceFieldValue outlet06Pressure write:
+    total faces   = 139
+    total area    = 7.02383055089e-06
+
+    areaAverage(outlet06) of p = 0
+
+surfaceFieldValue outlet06TotalPressure write:
+    total faces   = 139
+    total area    = 7.02383055089e-06
+
+    weightedAverage(outlet06) of ptPa = 2308.60029292
+
+surfaceFieldValue outlet07Flux write:
+    total faces   = 142
+    total area    = 7.02683158575e-06
+
+    sum(outlet07) of phi = 1.7062377291e-05
+
+surfaceFieldValue outlet07Pressure write:
+    total faces   = 142
+    total area    = 7.02683158575e-06
+
+    areaAverage(outlet07) of p = 0
+
+surfaceFieldValue outlet07TotalPressure write:
+    total faces   = 142
+    total area    = 7.02683158575e-06
+
+    weightedAverage(outlet07) of ptPa = 2532.501814
+
+surfaceFieldValue outlet08Flux write:
+    total faces   = 140
+    total area    = 7.02622920649e-06
+
+    sum(outlet08) of phi = 1.72252779095e-05
+
+surfaceFieldValue outlet08Pressure write:
+    total faces   = 140
+    total area    = 7.02622920649e-06
+
+    areaAverage(outlet08) of p = 0
+
+surfaceFieldValue outlet08TotalPressure write:
+    total faces   = 140
+    total area    = 7.02622920649e-06
+
+    weightedAverage(outlet08) of ptPa = 2582.9138119
+
+surfaceFieldValue outlet09Flux write:
+    total faces   = 144
+    total area    = 7.02702355697e-06
+
+    sum(outlet09) of phi = 1.72029142557e-05
+
+surfaceFieldValue outlet09Pressure write:
+    total faces   = 144
+    total area    = 7.02702355697e-06
+
+    areaAverage(outlet09) of p = 0
+
+surfaceFieldValue outlet09TotalPressure write:
+    total faces   = 144
+    total area    = 7.02702355697e-06
+
+    weightedAverage(outlet09) of ptPa = 2582.53450243
+
+surfaceFieldValue outlet10Flux write:
+    total faces   = 144
+    total area    = 7.02774470275e-06
+
+    sum(outlet10) of phi = 1.71955922308e-05
+
+surfaceFieldValue outlet10Pressure write:
+    total faces   = 144
+    total area    = 7.02774470275e-06
+
+    areaAverage(outlet10) of p = 0
+
+surfaceFieldValue outlet10TotalPressure write:
+    total faces   = 144
+    total area    = 7.02774470275e-06
+
+    weightedAverage(outlet10) of ptPa = 2581.86292463
+
+surfaceFieldValue outlet11Flux write:
+    total faces   = 140
+    total area    = 7.02660493955e-06
+
+    sum(outlet11) of phi = 1.72259919628e-05
+
+surfaceFieldValue outlet11Pressure write:
+    total faces   = 140
+    total area    = 7.02660493955e-06
+
+    areaAverage(outlet11) of p = 0
+
+surfaceFieldValue outlet11TotalPressure write:
+    total faces   = 140
+    total area    = 7.02660493955e-06
+
+    weightedAverage(outlet11) of ptPa = 2583.2462327
+
+surfaceFieldValue outlet12Flux write:
+    total faces   = 142
+    total area    = 7.02607891864e-06
+
+    sum(outlet12) of phi = 1.70591397412e-05
+
+surfaceFieldValue outlet12Pressure write:
+    total faces   = 142
+    total area    = 7.02607891864e-06
+
+    areaAverage(outlet12) of p = 0
+
+surfaceFieldValue outlet12TotalPressure write:
+    total faces   = 142
+    total area    = 7.02607891864e-06
+
+    weightedAverage(outlet12) of ptPa = 2533.08313349
+
+surfaceFieldValue outlet13Flux write:
+    total faces   = 139
+    total area    = 7.02396488766e-06
+
+    sum(outlet13) of phi = 1.63494419879e-05
+
+surfaceFieldValue outlet13Pressure write:
+    total faces   = 139
+    total area    = 7.02396488766e-06
+
+    areaAverage(outlet13) of p = 0
+
+surfaceFieldValue outlet13TotalPressure write:
+    total faces   = 139
+    total area    = 7.02396488766e-06
+
+    weightedAverage(outlet13) of ptPa = 2317.9538336
+
+surfaceFieldValue outlet14Flux write:
+    total faces   = 148
+    total area    = 7.02675085471e-06
+
+    sum(outlet14) of phi = 1.64055480633e-05
+
+surfaceFieldValue outlet14Pressure write:
+    total faces   = 148
+    total area    = 7.02675085471e-06
+
+    areaAverage(outlet14) of p = 0
+
+surfaceFieldValue outlet14TotalPressure write:
+    total faces   = 148
+    total area    = 7.02675085471e-06
+
+    weightedAverage(outlet14) of ptPa = 2339.20420951
+
+surfaceFieldValue outlet15Flux write:
+    total faces   = 139
+    total area    = 7.02383055089e-06
+
+    sum(outlet15) of phi = 1.66745787883e-05
+
+surfaceFieldValue outlet15Pressure write:
+    total faces   = 139
+    total area    = 7.02383055089e-06
+
+    areaAverage(outlet15) of p = 0
+
+surfaceFieldValue outlet15TotalPressure write:
+    total faces   = 139
+    total area    = 7.02383055089e-06
+
+    weightedAverage(outlet15) of ptPa = 2416.83276919
+
+surfaceFieldValue outlet16Flux write:
+    total faces   = 142
+    total area    = 7.02683158575e-06
+
+    sum(outlet16) of phi = 1.70860739337e-05
+
+surfaceFieldValue outlet16Pressure write:
+    total faces   = 142
+    total area    = 7.02683158575e-06
+
+    areaAverage(outlet16) of p = 0
+
+surfaceFieldValue outlet16TotalPressure write:
+    total faces   = 142
+    total area    = 7.02683158575e-06
+
+    weightedAverage(outlet16) of ptPa = 2541.16014691
+
+surfaceFieldValue outlet17Flux write:
+    total faces   = 140
+    total area    = 7.02622920649e-06
+
+    sum(outlet17) of phi = 1.77430168642e-05
+
+surfaceFieldValue outlet17Pressure write:
+    total faces   = 140
+    total area    = 7.02622920649e-06
+
+    areaAverage(outlet17) of p = 0
+
+surfaceFieldValue outlet17TotalPressure write:
+    total faces   = 140
+    total area    = 7.02622920649e-06
+
+    weightedAverage(outlet17) of ptPa = 2747.7495376
+
+surfaceFieldValue outlet18Flux write:
+    total faces   = 144
+    total area    = 7.02702355697e-06
+
+    sum(outlet18) of phi = 1.86604510616e-05
+
+surfaceFieldValue outlet18Pressure write:
+    total faces   = 144
+    total area    = 7.02702355697e-06
+
+    areaAverage(outlet18) of p = 0
+
+surfaceFieldValue outlet18TotalPressure write:
+    total faces   = 144
+    total area    = 7.02702355697e-06
+
+    weightedAverage(outlet18) of ptPa = 3067.65892479
+
+fieldMinMax fieldBounds write:
+    min/max(mag(U)) = 0 3.88688361802
+    min/max(k) = 9.16240068237e-05 0.0869767681187
+    min/max(nut) = 0 2.11237150809e-05
+    min/max(omega) = 1170.53036594 2339278.34758
+    min/max(p) = 0 84.1246541611
+
+yPlus wallYPlus write:
+    writing field yPlus
+    patch walls y+ : min = 0.196081221607, max = 233.866500613, average = 25.2640579443
+
+End
+

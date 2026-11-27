@@ -1,0 +1,748 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _45e7c4a0-20241224 OPENFOAM=2412 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : /tmp/tbm-foam-runtime2412/foam/platforms/linux64GccDPInt32Opt/bin/simpleFoam -parallel -case /tmp/tbm-inlet-cases-20261127/I01
+Date   : Nov 27 2026
+Time   : 16:50:54
+Host   : 13bf381248d0
+PID    : 340033
+I/O    : uncollated
+Case   : /tmp/tbm-inlet-cases-20261127/I01
+nProcs : 4
+Hosts  :
+(
+    (13bf381248d0 4)
+)
+Pstream initialized with:
+    floatTransfer      : false
+    maxCommsSize       : 0
+    nProcsSimpleSum    : 0
+    nonBlockingExchange: 0 (tuning: 0)
+    exchange algorithm : 0
+    commsType          : nonBlocking
+    polling iterations : 0
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+
+SIMPLE: no convergence criteria found. Calculations will run for 100 steps.
+
+Reading field p
+
+Reading field U
+
+Reading/calculating face flux field phi
+
+Selecting incompressible transport model Newtonian
+Selecting turbulence model type RAS
+Selecting RAS turbulence model kOmegaSST
+Selecting patchDistMethod meshWave
+RAS
+{
+    RASModel        kOmegaSST;
+    turbulence      on;
+    printCoeffs     on;
+    alphaK1         0.85;
+    alphaK2         1;
+    alphaOmega1     0.5;
+    alphaOmega2     0.856;
+    gamma1          0.555555555556;
+    gamma2          0.44;
+    beta1           0.075;
+    beta2           0.0828;
+    betaStar        0.09;
+    a1              0.31;
+    b1              1;
+    c1              10;
+    F3              false;
+    decayControl    false;
+    kInf            0;
+    omegaInf        0;
+}
+
+No MRF models present
+
+No finite volume options present
+
+Starting time loop
+
+pressure totalPressurePa:
+    Operating mode: total
+    Not including hydrostatic effects
+
+surfaceFieldValue inlet01Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet01Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet01TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet02Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet02Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet02TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet03Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet03Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet03TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet04Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet04Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet04TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet05Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet05Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet05TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet06Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet06Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet06TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet07Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet07Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet07TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet08Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet08Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet08TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet09Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet09Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet09TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet10Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet10Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet10TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet11Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet11Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet11TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet12Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet12Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet12TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet13Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet13Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet13TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet14Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet14Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet14TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet15Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet15Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet15TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet16Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet16Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet16TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet17Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet17Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet17TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue inlet18Flux:
+    operation     = sum
+
+
+surfaceFieldValue inlet18Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue inlet18TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet01Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet01Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet01TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet02Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet02Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet02TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet03Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet03Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet03TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet04Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet04Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet04TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet05Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet05Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet05TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet06Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet06Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet06TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet07Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet07Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet07TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet08Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet08Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet08TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet09Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet09Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet09TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet10Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet10Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet10TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet11Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet11Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet11TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet12Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet12Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet12TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet13Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet13Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet13TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet14Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet14Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet14TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet15Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet15Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet15TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet16Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet16Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet16TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet17Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet17Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet17TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+surfaceFieldValue outlet18Flux:
+    operation     = sum
+
+
+surfaceFieldValue outlet18Pressure:
+    operation     = areaAverage
+
+
+surfaceFieldValue outlet18TotalPressure:
+    operation     = weightedAverage
+    weight field  = (phi)
+
+
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 128
+    For sample set shell_r464 did not found 2143 points out of 100000
+Print missing points by setting the debug flag for cloud
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_01 did not found 2 points out of 256
+Missing points:2((-0.0447388942694 0.00422557045205 -0.001) (-0.0474431077602 0.00491465920269 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_02 did not found 1 points out of 256
+Missing points:1((-0.0460386321086 0.012879836432 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_03 did not found 1 points out of 256
+Missing points:1((-0.0432723550873 0.020480120084 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_04 did not found 2 points out of 256
+Missing points:2((-0.0389787654922 0.0254795249018 -0.001) (-0.0392283286238 0.0274845793859 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_05 did not found 1 points out of 256
+Missing points:1((-0.0340294284158 0.0336803873863 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_06 did not found 2 points out of 256
+Missing points:2((-0.0275840572839 0.0368742331101 -0.001) (-0.0278336204154 0.0388792875942 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_08 did not found 1 points out of 256
+Missing points:1((-0.0132288774615 0.045689591079 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_09 did not found 2 points out of 256
+Missing points:2((-0.0025594867414 0.04640497798 -0.001) (-0.00526370023224 0.0470940667307 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_10 did not found 1 points out of 256
+Missing points:1((0.00282435269474 0.0470940667307 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_11 did not found 2 points out of 256
+Missing points:2((0.0134937434148 0.0450005023284 -0.001) (0.010789529924 0.045689591079 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_12 did not found 2 points out of 256
+Missing points:2((0.0186393767076 0.0409182595736 -0.001) (0.018389813576 0.0429233140577 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_13 did not found 1 points out of 256
+Missing points:1((0.0256438360095 0.0368742331101 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_14 did not found 1 points out of 256
+Missing points:1((0.0315900808783 0.0336803873863 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_15 did not found 1 points out of 256
+Missing points:1((0.0370385442178 0.0254795249018 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_16 did not found 1 points out of 256
+Missing points:1((0.0408330075497 0.020480120084 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_17 did not found 2 points out of 256
+Missing points:2((0.0463034980619 0.0121907476813 -0.001) (0.0435992845711 0.012879836432 -0.001))
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 119
+    For sample set root_out_18 did not found 1 points out of 256
+Missing points:1((0.0450037602227 0.00491465920269 -0.001))
+Sampled set:
+    shell_r464 -> raw
+    root_out_01 -> raw
+    root_out_02 -> raw
+    root_out_03 -> raw
+    root_out_04 -> raw
+    root_out_05 -> raw
+    root_out_06 -> raw
+    root_out_07 -> raw
+    root_out_08 -> raw
+    root_out_09 -> raw
+    root_out_10 -> raw
+    root_out_11 -> raw
+    root_out_12 -> raw
+    root_out_13 -> raw
+    root_out_14 -> raw
+    root_out_15 -> raw
+    root_out_16 -> raw
+    root_out_17 -> raw
+    root_out_18 -> raw
+
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 128
+    For sample set shell_r452 did not found 877 points out of 40000
+Print missing points by setting the debug flag for cloud
+--> FOAM Warning : 
+    From void Foam::cloudSet::calcSamples(Foam::DynamicList<Foam::Vector<double> >&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<int>&, Foam::DynamicList<double>&) const
+    in file sampledSet/cloud/cloudSet.C at line 128
+    For sample set shell_r476 did not found 839 points out of 40000
+Print missing points by setting the debug flag for cloud
+Sampled set:
+    shell_r452 -> raw
+    shell_r476 -> raw
+
+Time = 1
+
+smoothSolver:  Solving for Ux, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Uy, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Uz, Initial residual = 1, Final residual = 0.00117703940925, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1, Final residual = 0.00832760436379, No Iterations 11
+time step continuity errors : sum local = 0.0607537121538, global = -0.00846265659542, cumulative = -0.00846265659542
+smoothSolver:  Solving for omega, Initial residual = 0.0143985541587, Final residual = 0.000225044567894, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 0.999999999975, Final residual = 0.0305901273786, No Iterations 1
+ExecutionTime = 128.03 s  ClockTime = 134 s
+
+Time = 2
+
+smoothSolver:  Solving for Ux, Initial residual = 0.13287916303, Final residual = 0.00441187939697, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.254666952088, Final residual = 0.00910303155952, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.125494947586, Final residual = 0.0042644030626, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.156970414059, Final residual = 0.000986522098156, No Iterations 9
+time step continuity errors : sum local = 0.159691970134, global = -0.0147252714845, cumulative = -0.0231879280799
+smoothSolver:  Solving for omega, Initial residual = 0.0100552633552, Final residual = 0.000158140700081, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 0.559802397718, Final residual = 0.016751520351, No Iterations 1
+ExecutionTime = 154.09 s  ClockTime = 161 s
+
+Time = 3
+
+smoothSolver:  Solving for Ux, Initial residual = 0.185444200899, Final residual = 0.00625387275347, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.345773190926, Final residual = 0.0123338185769, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.201615842402, Final residual = 0.00678532947849, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.08603032433, Final residual = 0.000754366405006, No Iterations 7
+time step continuity errors : sum local = 0.407054187044, global = -0.0334099969159, cumulative = -0.0565979249958
+smoothSolver:  Solving for omega, Initial residual = 0.00653033526518, Final residual = 0.000123478088417, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 0.322605675738, Final residual = 0.009514137436, No Iterations 1
+ExecutionTime = 170.53 s  ClockTime = 178 s
+
+Time = 4
+
+smoothSolver:  Solving for Ux, Initial residual = 0.160136609261, Final residual = 0.00541751024721, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.293381202575, Final residual = 0.0104463482194, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.172224868251, Final residual = 0.00576802164464, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0711814217871, Final residual = 0.000433387028114, No Iterations 4
+time step continuity errors : sum local = 0.326276880931, global = -0.0443480517722, cumulative = -0.100945976768
+smoothSolver:  Solving for omega, Initial residual = 0.00556801844076, Final residual = 0.000114284510234, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 0.200365211171, Final residual = 0.00591113113227, No Iterations 1
+ExecutionTime = 188.07 s  ClockTime = 196 s
+
+Time = 5
+
+smoothSolver:  Solving for Ux, Initial residual = 0.120657640955, Final residual = 0.00409771889166, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.226245776738, Final residual = 0.00804405237697, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.130211870766, Final residual = 0.00434805507869, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0684090647621, Final residual = 0.000372669800818, No Iterations 7
+time step continuity errors : sum local = 0.288875877368, global = 0.018868314812, cumulative = -0.082077661956
+smoothSolver:  Solving for omega, Initial residual = 0.00464829647434, Final residual = 0.000103660002131, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 0.154881947627, Final residual = 0.00454417747752, No Iterations 1
+ExecutionTime = 204.16 s  ClockTime = 213 s
+
+Time = 6
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0844547817331, Final residual = 0.00286275336098, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.157747411256, Final residual = 0.00560085304086, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0898545356576, Final residual = 0.00299179154976, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.0622781545128, Final residual = 0.000338116557366, No Iterations 8
+time step continuity errors : sum local = 0.22205550319, global = 0.0168606441803, cumulative = -0.0652170177757
+smoothSolver:  Solving for omega, Initial residual = 0.00417097532214, Final residual = 9.52482424039e-05, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 0.131575434812, Final residual = 0.00383496480717, No Iterations 1
+ExecutionTime = 220.7 s  ClockTime = 230 s
+
+Time = 7
+
+smoothSolver:  Solving for Ux, Initial residual = 0.053903515433, Final residual = 0.00176986148714, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.0911583316744, Final residual = 0.00323019248073, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.0524639556571, Final residual = 0.00174185261633, No Iterations 1

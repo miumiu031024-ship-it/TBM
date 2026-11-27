@@ -1,0 +1,94 @@
+{
+  "k": {
+    "global_sha256": "aaa707d19d852156e5ed37562c5b4d3cb2c55cb0b4a0b9d380eea70328983e4a",
+    "min": 7.77700496715e-07,
+    "max": 0.271237561351,
+    "internal_count": 4997775,
+    "all_finite": true,
+    "new_rank_source_sha256": {
+      "processor0/100/k.gz": "743198cd078b963f49402e2bb9e14be9d54388852f05fbc31b15977711c46167",
+      "processor1/100/k.gz": "28625dabce4fed22a89c3859b7df5c8447bd4fedb507e538c21032b1f4413177",
+      "processor2/100/k.gz": "e67ce54ef7e64482fbbd9aa70302f1a4e351309a19dbeed799116f30bc92517b",
+      "processor3/100/k.gz": "e46a8fa2f5349167682468416122d1fdabea86222b2db85edabe2a42b8b33d6a"
+    }
+  },
+  "nut": {
+    "global_sha256": "1f9c6b791ae00f1841a91a1b165bd33062b70acbce0e4a0c58981e7c1379173b",
+    "min": 7.9613845967e-13,
+    "max": 3.24705955147e-05,
+    "internal_count": 4997775,
+    "all_finite": true,
+    "new_rank_source_sha256": {
+      "processor0/100/nut.gz": "04749be17266a02fcdb05914fe473818ff302794fa70e03733b4b733983834aa",
+      "processor1/100/nut.gz": "b96aac785e2da56fb05de3c6f546817bc44e17f98d7bc9a25ad49824de147ccb",
+      "processor2/100/nut.gz": "5b5885d74f78400d6dc144050a41b45c378a07320029df87b794cbd6d7e0ec65",
+      "processor3/100/nut.gz": "f83968b7fea0848f691c86d0c22e01a56e7b68645e3b4e4954e0f5bd7114b9cb"
+    }
+  },
+  "omega": {
+    "global_sha256": "bef646b574ffc1fe4b82d77ff1a9e455a66be465e7897c220bce51cc0b820709",
+    "min": 651.281210342,
+    "max": 2338612.66636,
+    "internal_count": 4997775,
+    "all_finite": true,
+    "new_rank_source_sha256": {
+      "processor0/100/omega.gz": "8d945c1cb3fb6329d1a4fc081a190de78ad366bf3ed644d68f2ee8f3c63749d8",
+      "processor1/100/omega.gz": "39f39b675dd549d0b38b971a5846f5bbdf8cde241c3e53cc4deb1318907d0dbb",
+      "processor2/100/omega.gz": "0022ef0b5e62aca5841292e8b82efafcf02a748f61cb92647e8354a330a7d7c1",
+      "processor3/100/omega.gz": "29195243fe5284bdd21739f5d9ef9b73e5d21bb381d788805bc52425069bb2db"
+    }
+  },
+  "p": {
+    "global_sha256": "fe7bbce2e745a0efc556a79db32fb3f123accff3b7cfe093d69125a8dd8c8f1e",
+    "min": -9.17295833455,
+    "max": 5.77744284807,
+    "internal_count": 4997775,
+    "all_finite": true,
+    "new_rank_source_sha256": {
+      "processor0/100/p.gz": "aea51105fd725a7f8facbb3e4b0cb7b68bc5e585a973650a24b1f1d08db70722",
+      "processor1/100/p.gz": "651c884a30670147604f237cf74ce74be4e3a86135b88cbbd9283b95e21a4b11",
+      "processor2/100/p.gz": "e322faf3ceded82a3830761c2c71439a15a207e6aa6c3dbbb5d68b98bd11db4e",
+      "processor3/100/p.gz": "709cbfac8deacad91eb3608e2d1ca4f1bfe7c07dbc5d32a5179de558b01836f7"
+    }
+  },
+  "phi": {
+    "global_sha256": "52783102f8623fe49de304bfe069ca715b51f52041daa337338f72157575c47b",
+    "min": -2.03978568628e-07,
+    "max": 2.0497950754e-07,
+    "internal_count": 14473982,
+    "all_finite": true,
+    "new_rank_source_sha256": {
+      "processor0/100/phi.gz": "a4806bb2b8093862560d20eebc2d052bafd7357b273e2e72964dc97f6386e5f4",
+      "processor1/100/phi.gz": "05840f600e3d41ee6ac6c267ff25670a56246de101482f5a03a9b3b730c4cc0c",
+      "processor2/100/phi.gz": "3dc4e1f7dc814353ad7e2eeb0cf7c43f59a33327e8cbeadb3919a13ece5aea22",
+      "processor3/100/phi.gz": "f5195186bb583fc049a1f70f570219e76b140198160a355a52abe8bfd64a9dcd"
+    }
+  },
+  "yPlus": {
+    "global_sha256": "ef31fab1da633842e8c4686e252e95b3e09e3c5a10b96c8aadc58bce8191ad83",
+    "min": 0.0,
+    "max": 0.0,
+    "internal_count": 1,
+    "all_finite": true,
+    "new_rank_source_sha256": {
+      "processor0/100/yPlus.gz": "af1a3194f38c8016176d548279cd2aedc4b28ce50f6c6f430a1bb889c71ef441",
+      "processor1/100/yPlus.gz": "b78961bdb2b6120d6d3f1a805ef518a540d43d45a6b7998dadfa27b06ad4296e",
+      "processor2/100/yPlus.gz": "6ee3783bdb6ae01a7682e94462cbbccf6b954e269cbf3db36970f5fcfb935fba",
+      "processor3/100/yPlus.gz": "fe4460efc49f33a389e5e0a6e8204a10ddc93d7a983e9a5408f1434a439c0b07"
+    }
+  },
+  "U": {
+    "global_sha256": "a51ee525b92567756c0cd30383d3e93e598ca94010a72113566bd54a10ca1a65",
+    "min": -3.43824108169,
+    "max": 2.89293023906,
+    "internal_count": 4997775,
+    "all_finite": true,
+    "max_speed_m_s": 3.4384521270595387,
+    "new_rank_source_sha256": {
+      "processor0/100/U.gz": "1d05f2746a682c7f238fde0f46b3e9bee07913abddd7cb1d018b4a334cfe3e98",
+      "processor1/100/U.gz": "1c08e3991be9a3f72a9cd9b080ef848cc220fc5da4bbfb014c9edbae796ce852",
+      "processor2/100/U.gz": "c47c93aa4cdf7aeb2f70c835136076ae9c126d9e6a1881dd35363cdb2b344ef1",
+      "processor3/100/U.gz": "d031199f97bca96e7df913b65b0dd9e75cb9d136d5878c84f65f27fc5e5aa70b"
+    }
+  }
+}

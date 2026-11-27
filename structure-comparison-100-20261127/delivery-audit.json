@@ -1,0 +1,9 @@
+{
+  "B00": "100 normal,80 new iterations, native fields and all100 flow rows verified",
+  "C01": "100 normal,80 new iterations, native fields and all100 flow rows verified",
+  "C02": "100 normal,80 new iterations, native fields and all100 flow rows verified",
+  "figures": "PNG decodes; expected dimensions",
+  "HTML": "8 embedded figures and numeric tables",
+  "PPTX": "8 valid slides; media archive CRC passes",
+  "originals": "All protected hashes unchanged"
+}

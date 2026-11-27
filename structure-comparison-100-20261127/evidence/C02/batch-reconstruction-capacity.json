@@ -1,0 +1,7 @@
+{
+  "free_bytes": 1059356672,
+  "new_rank100_bytes": 366066985,
+  "conservative_global_proxy_bytes": 420977032.74999994,
+  "reserve_bytes": 314572800,
+  "method": "one native reconstruct pass; each resulting field independently validated before removing only new redundant rank fields"
+}

@@ -1,0 +1,14 @@
+{
+  "source": "existing STEP files; read-only, no new CAD or geometry edits",
+  "models": {
+    "B00": "B00_baseline",
+    "C01": "C01_partition_yaw_plus1",
+    "C02": "C02_partition_yaw_minus1"
+  },
+  "camera": {
+    "elev": 22,
+    "azim": 60,
+    "projection": "orthographic"
+  },
+  "color_meaning": "water domains and divider geometry, not flow speed"
+}

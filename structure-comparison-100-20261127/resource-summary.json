@@ -1,0 +1,32 @@
+{
+  "B00": {
+    "sample_count": 298,
+    "minimum_free_GiB": 1.781097412109375,
+    "peak_container_memory_GiB": 8.822193145751953,
+    "peak_container_anonymous_GiB": 8.599285125732422,
+    "peak_summed_solver_RSS_GiB": 8.781448364257812
+  },
+  "C01": {
+    "sample_count": 329,
+    "minimum_free_GiB": 1.3307037353515625,
+    "peak_container_memory_GiB": 10.570503234863281,
+    "peak_container_anonymous_GiB": 8.42510986328125,
+    "peak_summed_solver_RSS_GiB": 8.609577178955078
+  },
+  "C02": {
+    "sample_count": 296,
+    "minimum_free_GiB": 0.9785614013671875,
+    "peak_container_memory_GiB": 10.655082702636719,
+    "peak_container_anonymous_GiB": 8.370899200439453,
+    "peak_summed_solver_RSS_GiB": 8.61648941040039
+  },
+  "I01": {
+    "sample_count": 48,
+    "minimum_free_GiB": 1.290771484375,
+    "peak_container_memory_GiB": null,
+    "peak_container_anonymous_GiB": null,
+    "peak_summed_solver_RSS_GiB": 7.691581726074219,
+    "execution_scope": "native identical runtime, temporary cases on tmpfs",
+    "container_statistics_not_applicable": true
+  }
+}

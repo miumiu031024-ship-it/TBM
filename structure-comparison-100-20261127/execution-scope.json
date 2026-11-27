@@ -1,0 +1,29 @@
+{
+  "start_date_JST": "2026-11-27",
+  "verified_case100_completed": {
+    "B00": true,
+    "C01": true,
+    "C02": true,
+    "I01": false,
+    "I02": false
+  },
+  "CFD_execution_status": {
+    "B00": "completed100",
+    "C01": "completed100",
+    "C02": "completed100",
+    "I01": "started",
+    "I02": "prepared-only"
+  },
+  "B_C_additional_iterations": [
+    21,
+    100
+  ],
+  "new_CAD": false,
+  "new_mesh_generation": false,
+  "reused_repaired_meshes": true,
+  "E01_E02_on_hold": true,
+  "iteration200_not_executed": true,
+  "original_input_files_preserved": true,
+  "native_field_storage": "/workspace/scratch/tbm-structure-100-20261127",
+  "full_mesh_and_100_fields_included_in_delivery": false
+}

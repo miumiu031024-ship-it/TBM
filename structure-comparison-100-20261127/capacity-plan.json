@@ -1,0 +1,18 @@
+{
+  "free_bytes_at_prepare": 2693828608,
+  "method": [
+    "reuse original meshes and20 fields by reference; no writes to source inputs",
+    "lossless gzip ONLY newly created processor meshes; confirm round-trip hash before deleting their temporary uncompressed duplicates",
+    "remove ONLY newly created processor20 duplicate after solver has loaded all initial fields at Time21",
+    "write full native fields only at100, ASCII gzip12; all original20 binary fields retained",
+    "sample primary shell+root sections every10; auxiliary shells at100; compressed raw output",
+    "reconstruct100 and validate before removing ONLY this task processor copies"
+  ],
+  "protected_existing_files": 131,
+  "conservative_target_peak_new_GiB": 2.15,
+  "minimum_free_guard_MiB": 300,
+  "source20_states_preserved": true,
+  "new_global100_states_preserved": true,
+  "E01_E02_on_hold": true,
+  "I01_I02_after_structural_results": true
+}

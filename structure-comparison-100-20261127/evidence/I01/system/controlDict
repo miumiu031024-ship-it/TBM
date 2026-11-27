@@ -1,0 +1,189 @@
+FoamFile {version 2.0; format ascii; class dictionary; object controlDict;}
+application simpleFoam; startFrom startTime; startTime 0; stopAt endTime; endTime 100; deltaT 1;
+writeControl timeStep; writeInterval 100; purgeWrite 0; writeFormat ascii; writePrecision 12; writeCompression on; timeFormat general; timePrecision 8; runTimeModifiable false;
+functions {
+totalPressurePa { type pressure; libs (fieldFunctionObjects); mode total; field p; U U; rho rhoInf; rhoInf 746.20095590146195; pRef 0; hydroStaticMode none; result ptPa; executeControl timeStep; executeInterval 1; writeControl none; log false; }
+inlet01Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet01; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet01Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet01; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet01TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet01; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet02Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet02; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet02Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet02; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet02TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet02; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet03Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet03; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet03Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet03; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet03TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet03; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet04Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet04; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet04Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet04; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet04TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet04; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet05Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet05; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet05Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet05; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet05TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet05; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet06Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet06; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet06Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet06; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet06TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet06; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet07Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet07; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet07Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet07; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet07TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet07; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet08Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet08; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet08Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet08; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet08TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet08; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet09Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet09; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet09Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet09; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet09TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet09; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet10Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet10; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet10Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet10; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet10TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet10; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet11Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet11; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet11Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet11; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet11TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet11; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet12Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet12; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet12Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet12; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet12TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet12; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet13Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet13; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet13Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet13; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet13TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet13; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet14Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet14; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet14Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet14; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet14TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet14; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet15Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet15; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet15Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet15; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet15TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet15; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet16Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet16; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet16Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet16; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet16TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet16; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet17Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet17; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet17Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet17; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet17TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet17; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet18Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet18; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet18Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet18; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+inlet18TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name inlet18; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet01Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet01; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet01Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet01; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet01TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet01; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet02Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet02; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet02Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet02; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet02TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet02; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet03Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet03; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet03Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet03; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet03TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet03; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet04Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet04; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet04Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet04; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet04TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet04; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet05Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet05; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet05Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet05; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet05TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet05; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet06Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet06; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet06Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet06; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet06TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet06; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet07Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet07; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet07Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet07; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet07TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet07; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet08Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet08; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet08Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet08; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet08TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet08; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet09Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet09; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet09Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet09; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet09TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet09; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet10Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet10; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet10Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet10; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet10TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet10; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet11Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet11; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet11Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet11; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet11TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet11; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet12Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet12; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet12Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet12; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet12TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet12; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet13Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet13; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet13Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet13; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet13TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet13; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet14Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet14; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet14Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet14; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet14TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet14; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet15Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet15; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet15Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet15; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet15TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet15; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet16Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet16; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet16Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet16; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet16TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet16; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet17Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet17; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet17Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet17; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet17TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet17; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet18Flux { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet18; operation sum;  fields (phi); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet18Pressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet18; operation areaAverage;  fields (p); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+outlet18TotalPressure { type surfaceFieldValue; libs (fieldFunctionObjects); regionType patch; name outlet18; operation weightedAverage; weightField phi; fields (ptPa); writeFields false; log false; writeControl timeStep; writeInterval 1; }
+fieldBounds {type fieldMinMax; libs (fieldFunctionObjects); fields (U p k omega nut); mode magnitude; location false; log false; writeControl timeStep; writeInterval 1;}
+primaryAndRoots { type sets; libs (sampling); interpolationScheme cellPoint; fields (U p); setFormat raw;
+ formatOptions { raw { compression on; precision 12; } }
+ executeControl timeStep; executeInterval 10; writeControl timeStep; writeInterval 10; log false;
+ sets (
+shell_r464 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/shell_r464.inc"
+); }
+root_out_01 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_01.inc"
+); }
+root_out_02 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_02.inc"
+); }
+root_out_03 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_03.inc"
+); }
+root_out_04 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_04.inc"
+); }
+root_out_05 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_05.inc"
+); }
+root_out_06 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_06.inc"
+); }
+root_out_07 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_07.inc"
+); }
+root_out_08 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_08.inc"
+); }
+root_out_09 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_09.inc"
+); }
+root_out_10 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_10.inc"
+); }
+root_out_11 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_11.inc"
+); }
+root_out_12 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_12.inc"
+); }
+root_out_13 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_13.inc"
+); }
+root_out_14 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_14.inc"
+); }
+root_out_15 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_15.inc"
+); }
+root_out_16 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_16.inc"
+); }
+root_out_17 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_17.inc"
+); }
+root_out_18 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/root_out_18.inc"
+); }
+); }
+auxiliaryShells { type sets; libs (sampling); interpolationScheme cellPoint; fields (U p); setFormat raw;
+ formatOptions { raw { compression on; precision 12; } }
+ executeControl timeStep; executeInterval 100; writeControl writeTime; writeInterval 1; log false;
+ sets (
+shell_r452 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/shell_r452.inc"
+); }
+shell_r476 { type cloud; axis xyz; points (
+#include "/workspace/scratch/tbm-structure-100-20261127/sampling/shell_r476.inc"
+); }
+); }
+wallYPlus {type yPlus; libs (fieldFunctionObjects); executeControl writeTime; writeControl writeTime; log true;}
+}

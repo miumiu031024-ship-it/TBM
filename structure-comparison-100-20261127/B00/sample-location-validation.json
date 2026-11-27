@@ -1,0 +1,1402 @@
+[
+  {
+    "set": "shell_r464",
+    "iteration": 20,
+    "points_requested": 100000,
+    "points_found": 97857,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.057077839005362e-14
+  },
+  {
+    "set": "shell_r464",
+    "iteration": 30,
+    "points_requested": 100000,
+    "points_found": 97857,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.057077839005362e-14
+  },
+  {
+    "set": "shell_r464",
+    "iteration": 40,
+    "points_requested": 100000,
+    "points_found": 97857,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.057077839005362e-14
+  },
+  {
+    "set": "shell_r464",
+    "iteration": 50,
+    "points_requested": 100000,
+    "points_found": 97857,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.057077839005362e-14
+  },
+  {
+    "set": "shell_r464",
+    "iteration": 60,
+    "points_requested": 100000,
+    "points_found": 97857,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.057077839005362e-14
+  },
+  {
+    "set": "shell_r464",
+    "iteration": 70,
+    "points_requested": 100000,
+    "points_found": 97857,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.057077839005362e-14
+  },
+  {
+    "set": "shell_r464",
+    "iteration": 80,
+    "points_requested": 100000,
+    "points_found": 97857,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.057077839005362e-14
+  },
+  {
+    "set": "shell_r464",
+    "iteration": 90,
+    "points_requested": 100000,
+    "points_found": 97857,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.057077839005362e-14
+  },
+  {
+    "set": "shell_r464",
+    "iteration": 100,
+    "points_requested": 100000,
+    "points_found": 97857,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.057077839005362e-14
+  },
+  {
+    "set": "shell_r452",
+    "iteration": 20,
+    "points_requested": 40000,
+    "points_found": 39123,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.061493287563004e-14
+  },
+  {
+    "set": "shell_r452",
+    "iteration": 100,
+    "points_requested": 40000,
+    "points_found": 39123,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.061493287563004e-14
+  },
+  {
+    "set": "shell_r476",
+    "iteration": 20,
+    "points_requested": 40000,
+    "points_found": 39161,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.037939728251259e-14
+  },
+  {
+    "set": "shell_r476",
+    "iteration": 100,
+    "points_requested": 40000,
+    "points_found": 39161,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.037939728251259e-14
+  },
+  {
+    "set": "root_out_01",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.992687287929118e-14
+  },
+  {
+    "set": "root_out_01",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.992687287929118e-14
+  },
+  {
+    "set": "root_out_01",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.992687287929118e-14
+  },
+  {
+    "set": "root_out_01",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.992687287929118e-14
+  },
+  {
+    "set": "root_out_01",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.992687287929118e-14
+  },
+  {
+    "set": "root_out_01",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.992687287929118e-14
+  },
+  {
+    "set": "root_out_01",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.992687287929118e-14
+  },
+  {
+    "set": "root_out_01",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.992687287929118e-14
+  },
+  {
+    "set": "root_out_01",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.992687287929118e-14
+  },
+  {
+    "set": "root_out_02",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.796670383686817e-14
+  },
+  {
+    "set": "root_out_02",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.796670383686817e-14
+  },
+  {
+    "set": "root_out_02",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.796670383686817e-14
+  },
+  {
+    "set": "root_out_02",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.796670383686817e-14
+  },
+  {
+    "set": "root_out_02",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.796670383686817e-14
+  },
+  {
+    "set": "root_out_02",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.796670383686817e-14
+  },
+  {
+    "set": "root_out_02",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.796670383686817e-14
+  },
+  {
+    "set": "root_out_02",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.796670383686817e-14
+  },
+  {
+    "set": "root_out_02",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.796670383686817e-14
+  },
+  {
+    "set": "root_out_03",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.038467877968514e-14
+  },
+  {
+    "set": "root_out_03",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.038467877968514e-14
+  },
+  {
+    "set": "root_out_03",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.038467877968514e-14
+  },
+  {
+    "set": "root_out_03",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.038467877968514e-14
+  },
+  {
+    "set": "root_out_03",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.038467877968514e-14
+  },
+  {
+    "set": "root_out_03",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.038467877968514e-14
+  },
+  {
+    "set": "root_out_03",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.038467877968514e-14
+  },
+  {
+    "set": "root_out_03",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.038467877968514e-14
+  },
+  {
+    "set": "root_out_03",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.038467877968514e-14
+  },
+  {
+    "set": "root_out_04",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.823213231789254e-14
+  },
+  {
+    "set": "root_out_04",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.823213231789254e-14
+  },
+  {
+    "set": "root_out_04",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.823213231789254e-14
+  },
+  {
+    "set": "root_out_04",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.823213231789254e-14
+  },
+  {
+    "set": "root_out_04",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.823213231789254e-14
+  },
+  {
+    "set": "root_out_04",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.823213231789254e-14
+  },
+  {
+    "set": "root_out_04",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.823213231789254e-14
+  },
+  {
+    "set": "root_out_04",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.823213231789254e-14
+  },
+  {
+    "set": "root_out_04",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.823213231789254e-14
+  },
+  {
+    "set": "root_out_05",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.970279600254763e-14
+  },
+  {
+    "set": "root_out_05",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.970279600254763e-14
+  },
+  {
+    "set": "root_out_05",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.970279600254763e-14
+  },
+  {
+    "set": "root_out_05",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.970279600254763e-14
+  },
+  {
+    "set": "root_out_05",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.970279600254763e-14
+  },
+  {
+    "set": "root_out_05",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.970279600254763e-14
+  },
+  {
+    "set": "root_out_05",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.970279600254763e-14
+  },
+  {
+    "set": "root_out_05",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.970279600254763e-14
+  },
+  {
+    "set": "root_out_05",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.970279600254763e-14
+  },
+  {
+    "set": "root_out_06",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.959501308753061e-14
+  },
+  {
+    "set": "root_out_06",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.959501308753061e-14
+  },
+  {
+    "set": "root_out_06",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.959501308753061e-14
+  },
+  {
+    "set": "root_out_06",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.959501308753061e-14
+  },
+  {
+    "set": "root_out_06",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.959501308753061e-14
+  },
+  {
+    "set": "root_out_06",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.959501308753061e-14
+  },
+  {
+    "set": "root_out_06",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.959501308753061e-14
+  },
+  {
+    "set": "root_out_06",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.959501308753061e-14
+  },
+  {
+    "set": "root_out_06",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.959501308753061e-14
+  },
+  {
+    "set": "root_out_07",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 256,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.758667753441207e-14
+  },
+  {
+    "set": "root_out_07",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 256,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.758667753441207e-14
+  },
+  {
+    "set": "root_out_07",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 256,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.758667753441207e-14
+  },
+  {
+    "set": "root_out_07",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 256,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.758667753441207e-14
+  },
+  {
+    "set": "root_out_07",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 256,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.758667753441207e-14
+  },
+  {
+    "set": "root_out_07",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 256,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.758667753441207e-14
+  },
+  {
+    "set": "root_out_07",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 256,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.758667753441207e-14
+  },
+  {
+    "set": "root_out_07",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 256,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.758667753441207e-14
+  },
+  {
+    "set": "root_out_07",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 256,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.758667753441207e-14
+  },
+  {
+    "set": "root_out_08",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.05082361878768e-14
+  },
+  {
+    "set": "root_out_08",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.05082361878768e-14
+  },
+  {
+    "set": "root_out_08",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.05082361878768e-14
+  },
+  {
+    "set": "root_out_08",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.05082361878768e-14
+  },
+  {
+    "set": "root_out_08",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.05082361878768e-14
+  },
+  {
+    "set": "root_out_08",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.05082361878768e-14
+  },
+  {
+    "set": "root_out_08",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.05082361878768e-14
+  },
+  {
+    "set": "root_out_08",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.05082361878768e-14
+  },
+  {
+    "set": "root_out_08",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.05082361878768e-14
+  },
+  {
+    "set": "root_out_09",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 5.007796832720776e-14
+  },
+  {
+    "set": "root_out_09",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 5.007796832720776e-14
+  },
+  {
+    "set": "root_out_09",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 5.007796832720776e-14
+  },
+  {
+    "set": "root_out_09",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 5.007796832720776e-14
+  },
+  {
+    "set": "root_out_09",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 5.007796832720776e-14
+  },
+  {
+    "set": "root_out_09",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 5.007796832720776e-14
+  },
+  {
+    "set": "root_out_09",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 5.007796832720776e-14
+  },
+  {
+    "set": "root_out_09",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 5.007796832720776e-14
+  },
+  {
+    "set": "root_out_09",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 5.007796832720776e-14
+  },
+  {
+    "set": "root_out_10",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9946048062354484e-14
+  },
+  {
+    "set": "root_out_10",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9946048062354484e-14
+  },
+  {
+    "set": "root_out_10",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9946048062354484e-14
+  },
+  {
+    "set": "root_out_10",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9946048062354484e-14
+  },
+  {
+    "set": "root_out_10",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9946048062354484e-14
+  },
+  {
+    "set": "root_out_10",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9946048062354484e-14
+  },
+  {
+    "set": "root_out_10",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9946048062354484e-14
+  },
+  {
+    "set": "root_out_10",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9946048062354484e-14
+  },
+  {
+    "set": "root_out_10",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9946048062354484e-14
+  },
+  {
+    "set": "root_out_11",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.774734794454448e-14
+  },
+  {
+    "set": "root_out_11",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.774734794454448e-14
+  },
+  {
+    "set": "root_out_11",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.774734794454448e-14
+  },
+  {
+    "set": "root_out_11",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.774734794454448e-14
+  },
+  {
+    "set": "root_out_11",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.774734794454448e-14
+  },
+  {
+    "set": "root_out_11",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.774734794454448e-14
+  },
+  {
+    "set": "root_out_11",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.774734794454448e-14
+  },
+  {
+    "set": "root_out_11",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.774734794454448e-14
+  },
+  {
+    "set": "root_out_11",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.774734794454448e-14
+  },
+  {
+    "set": "root_out_12",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.769517688675659e-14
+  },
+  {
+    "set": "root_out_12",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.769517688675659e-14
+  },
+  {
+    "set": "root_out_12",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.769517688675659e-14
+  },
+  {
+    "set": "root_out_12",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.769517688675659e-14
+  },
+  {
+    "set": "root_out_12",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.769517688675659e-14
+  },
+  {
+    "set": "root_out_12",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.769517688675659e-14
+  },
+  {
+    "set": "root_out_12",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.769517688675659e-14
+  },
+  {
+    "set": "root_out_12",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.769517688675659e-14
+  },
+  {
+    "set": "root_out_12",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.769517688675659e-14
+  },
+  {
+    "set": "root_out_13",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.471826703007464e-14
+  },
+  {
+    "set": "root_out_13",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.471826703007464e-14
+  },
+  {
+    "set": "root_out_13",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.471826703007464e-14
+  },
+  {
+    "set": "root_out_13",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.471826703007464e-14
+  },
+  {
+    "set": "root_out_13",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.471826703007464e-14
+  },
+  {
+    "set": "root_out_13",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.471826703007464e-14
+  },
+  {
+    "set": "root_out_13",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.471826703007464e-14
+  },
+  {
+    "set": "root_out_13",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.471826703007464e-14
+  },
+  {
+    "set": "root_out_13",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.471826703007464e-14
+  },
+  {
+    "set": "root_out_14",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.890872194021825e-14
+  },
+  {
+    "set": "root_out_14",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.890872194021825e-14
+  },
+  {
+    "set": "root_out_14",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.890872194021825e-14
+  },
+  {
+    "set": "root_out_14",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.890872194021825e-14
+  },
+  {
+    "set": "root_out_14",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.890872194021825e-14
+  },
+  {
+    "set": "root_out_14",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.890872194021825e-14
+  },
+  {
+    "set": "root_out_14",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.890872194021825e-14
+  },
+  {
+    "set": "root_out_14",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.890872194021825e-14
+  },
+  {
+    "set": "root_out_14",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.890872194021825e-14
+  },
+  {
+    "set": "root_out_15",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.535453656688882e-14
+  },
+  {
+    "set": "root_out_15",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.535453656688882e-14
+  },
+  {
+    "set": "root_out_15",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.535453656688882e-14
+  },
+  {
+    "set": "root_out_15",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.535453656688882e-14
+  },
+  {
+    "set": "root_out_15",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.535453656688882e-14
+  },
+  {
+    "set": "root_out_15",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.535453656688882e-14
+  },
+  {
+    "set": "root_out_15",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.535453656688882e-14
+  },
+  {
+    "set": "root_out_15",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.535453656688882e-14
+  },
+  {
+    "set": "root_out_15",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.535453656688882e-14
+  },
+  {
+    "set": "root_out_16",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.00251731636318e-14
+  },
+  {
+    "set": "root_out_16",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.00251731636318e-14
+  },
+  {
+    "set": "root_out_16",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.00251731636318e-14
+  },
+  {
+    "set": "root_out_16",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.00251731636318e-14
+  },
+  {
+    "set": "root_out_16",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.00251731636318e-14
+  },
+  {
+    "set": "root_out_16",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.00251731636318e-14
+  },
+  {
+    "set": "root_out_16",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.00251731636318e-14
+  },
+  {
+    "set": "root_out_16",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.00251731636318e-14
+  },
+  {
+    "set": "root_out_16",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 7.00251731636318e-14
+  },
+  {
+    "set": "root_out_17",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.839001473510296e-14
+  },
+  {
+    "set": "root_out_17",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.839001473510296e-14
+  },
+  {
+    "set": "root_out_17",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.839001473510296e-14
+  },
+  {
+    "set": "root_out_17",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.839001473510296e-14
+  },
+  {
+    "set": "root_out_17",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.839001473510296e-14
+  },
+  {
+    "set": "root_out_17",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.839001473510296e-14
+  },
+  {
+    "set": "root_out_17",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.839001473510296e-14
+  },
+  {
+    "set": "root_out_17",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.839001473510296e-14
+  },
+  {
+    "set": "root_out_17",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 254,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 6.839001473510296e-14
+  },
+  {
+    "set": "root_out_18",
+    "iteration": 20,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9977676163176094e-14
+  },
+  {
+    "set": "root_out_18",
+    "iteration": 30,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9977676163176094e-14
+  },
+  {
+    "set": "root_out_18",
+    "iteration": 40,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9977676163176094e-14
+  },
+  {
+    "set": "root_out_18",
+    "iteration": 50,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9977676163176094e-14
+  },
+  {
+    "set": "root_out_18",
+    "iteration": 60,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9977676163176094e-14
+  },
+  {
+    "set": "root_out_18",
+    "iteration": 70,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9977676163176094e-14
+  },
+  {
+    "set": "root_out_18",
+    "iteration": 80,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9977676163176094e-14
+  },
+  {
+    "set": "root_out_18",
+    "iteration": 90,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9977676163176094e-14
+  },
+  {
+    "set": "root_out_18",
+    "iteration": 100,
+    "points_requested": 256,
+    "points_found": 255,
+    "duplicated_rows": 0,
+    "max_coordinate_error_m": 4.9977676163176094e-14
+  }
+]

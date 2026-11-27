@@ -1,0 +1,42 @@
+{
+  "free_bytes": 2710691840,
+  "free_GiB": 2.5245285034179688,
+  "compression_samples": [
+    {
+      "field": "U",
+      "sample_values": 150000,
+      "binary_gzip_bytes": 1146542,
+      "ascii12_gzip_bytes": 1046437
+    },
+    {
+      "field": "p",
+      "sample_values": 150000,
+      "binary_gzip_bytes": 1034163,
+      "ascii12_gzip_bytes": 902013
+    },
+    {
+      "field": "k",
+      "sample_values": 150000,
+      "binary_gzip_bytes": 1122191,
+      "ascii12_gzip_bytes": 973094
+    },
+    {
+      "field": "omega",
+      "sample_values": 150000,
+      "binary_gzip_bytes": 1133086,
+      "ascii12_gzip_bytes": 1015443
+    },
+    {
+      "field": "nut",
+      "sample_values": 150000,
+      "binary_gzip_bytes": 1132520,
+      "ascii12_gzip_bytes": 1067357
+    },
+    {
+      "field": "phi",
+      "sample_values": 150000,
+      "binary_gzip_bytes": 1163278,
+      "ascii12_gzip_bytes": 1131864
+    }
+  ]
+}

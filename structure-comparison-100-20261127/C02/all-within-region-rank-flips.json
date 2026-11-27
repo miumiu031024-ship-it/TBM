@@ -1,0 +1,416 @@
+[
+  {
+    "region": "left",
+    "pair": "OUT02-OUT01",
+    "from_iteration": 67,
+    "to_iteration": 71
+  },
+  {
+    "region": "left",
+    "pair": "OUT03-OUT01",
+    "from_iteration": 83,
+    "to_iteration": 87
+  },
+  {
+    "region": "left",
+    "pair": "OUT04-OUT01",
+    "from_iteration": 97,
+    "to_iteration": 100
+  },
+  {
+    "region": "left",
+    "pair": "OUT05-OUT01",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "left",
+    "pair": "OUT05-OUT01",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "left",
+    "pair": "OUT06-OUT01",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "left",
+    "pair": "OUT06-OUT01",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "left",
+    "pair": "OUT03-OUT02",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "left",
+    "pair": "OUT03-OUT02",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "left",
+    "pair": "OUT04-OUT02",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "left",
+    "pair": "OUT04-OUT02",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "left",
+    "pair": "OUT05-OUT02",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "left",
+    "pair": "OUT05-OUT02",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "left",
+    "pair": "OUT06-OUT02",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "left",
+    "pair": "OUT06-OUT02",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "left",
+    "pair": "OUT04-OUT03",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "left",
+    "pair": "OUT04-OUT03",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "left",
+    "pair": "OUT05-OUT03",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "left",
+    "pair": "OUT05-OUT03",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "left",
+    "pair": "OUT06-OUT03",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "left",
+    "pair": "OUT06-OUT03",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "left",
+    "pair": "OUT05-OUT04",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "left",
+    "pair": "OUT05-OUT04",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "left",
+    "pair": "OUT06-OUT04",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "left",
+    "pair": "OUT06-OUT04",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "center",
+    "pair": "OUT08-OUT07",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "center",
+    "pair": "OUT09-OUT07",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "center",
+    "pair": "OUT09-OUT07",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "center",
+    "pair": "OUT10-OUT07",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "center",
+    "pair": "OUT10-OUT07",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "center",
+    "pair": "OUT11-OUT07",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "center",
+    "pair": "OUT09-OUT08",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "center",
+    "pair": "OUT09-OUT08",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "center",
+    "pair": "OUT09-OUT08",
+    "from_iteration": 61,
+    "to_iteration": 92
+  },
+  {
+    "region": "center",
+    "pair": "OUT10-OUT08",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "center",
+    "pair": "OUT10-OUT08",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "center",
+    "pair": "OUT11-OUT09",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "center",
+    "pair": "OUT11-OUT09",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "center",
+    "pair": "OUT12-OUT09",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "center",
+    "pair": "OUT12-OUT09",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "center",
+    "pair": "OUT11-OUT10",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "center",
+    "pair": "OUT11-OUT10",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "center",
+    "pair": "OUT12-OUT10",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "center",
+    "pair": "OUT12-OUT10",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "right",
+    "pair": "OUT15-OUT13",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "right",
+    "pair": "OUT15-OUT13",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "right",
+    "pair": "OUT16-OUT13",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "right",
+    "pair": "OUT16-OUT13",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "right",
+    "pair": "OUT17-OUT13",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "right",
+    "pair": "OUT17-OUT13",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "right",
+    "pair": "OUT18-OUT13",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "right",
+    "pair": "OUT18-OUT13",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "right",
+    "pair": "OUT15-OUT14",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "right",
+    "pair": "OUT15-OUT14",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "right",
+    "pair": "OUT16-OUT14",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "right",
+    "pair": "OUT16-OUT14",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "right",
+    "pair": "OUT17-OUT14",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "right",
+    "pair": "OUT17-OUT14",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "right",
+    "pair": "OUT18-OUT14",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "right",
+    "pair": "OUT18-OUT14",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "right",
+    "pair": "OUT16-OUT15",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "right",
+    "pair": "OUT16-OUT15",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "right",
+    "pair": "OUT17-OUT15",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "right",
+    "pair": "OUT17-OUT15",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "right",
+    "pair": "OUT18-OUT15",
+    "from_iteration": 96,
+    "to_iteration": 100
+  },
+  {
+    "region": "right",
+    "pair": "OUT17-OUT16",
+    "from_iteration": 1,
+    "to_iteration": 2
+  },
+  {
+    "region": "right",
+    "pair": "OUT17-OUT16",
+    "from_iteration": 2,
+    "to_iteration": 3
+  },
+  {
+    "region": "right",
+    "pair": "OUT18-OUT16",
+    "from_iteration": 83,
+    "to_iteration": 86
+  },
+  {
+    "region": "right",
+    "pair": "OUT18-OUT17",
+    "from_iteration": 67,
+    "to_iteration": 70
+  }
+]
