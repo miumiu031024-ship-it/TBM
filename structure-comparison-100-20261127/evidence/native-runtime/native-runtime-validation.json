@@ -1,0 +1,95 @@
+{
+  "identical_executable_and_library_checks": [
+    {
+      "source": "/usr/lib/openfoam/openfoam2412/platforms/linux64GccDPInt32Opt/bin/simpleFoam",
+      "local_copy": "/tmp/tbm-foam-runtime2412/foam/platforms/linux64GccDPInt32Opt/bin/simpleFoam",
+      "sha256": "97404a4f5c3f8b4426bc1db1ffc22d9985aa32f4fb03498b09c728e37edaee65",
+      "match": true
+    },
+    {
+      "source": "/usr/lib/openfoam/openfoam2412/platforms/linux64GccDPInt32Opt/bin/decomposePar",
+      "local_copy": "/tmp/tbm-foam-runtime2412/foam/platforms/linux64GccDPInt32Opt/bin/decomposePar",
+      "sha256": "90819a382bc6d8eb6d9d3bc2e2f36fb64469215d1c16ee88021ce422c606b418",
+      "match": true
+    },
+    {
+      "source": "/usr/lib/openfoam/openfoam2412/platforms/linux64GccDPInt32Opt/bin/reconstructPar",
+      "local_copy": "/tmp/tbm-foam-runtime2412/foam/platforms/linux64GccDPInt32Opt/bin/reconstructPar",
+      "sha256": "2bc473f73385d7d5b57362b12a8794d8ca12990b1c19ad20dea461b36c883024",
+      "match": true
+    },
+    {
+      "source": "/usr/lib/openfoam/openfoam2412/platforms/linux64GccDPInt32Opt/bin/foamDictionary",
+      "local_copy": "/tmp/tbm-foam-runtime2412/foam/platforms/linux64GccDPInt32Opt/bin/foamDictionary",
+      "sha256": "c85b5dc81ab4103fdbbfce1b583c311be17767cf89889986a2710f7a305899c9",
+      "match": true
+    },
+    {
+      "source": "/usr/lib/openfoam/openfoam2412/platforms/linux64GccDPInt32Opt/lib/libOpenFOAM.so",
+      "local_copy": "/tmp/tbm-foam-runtime2412/foam/platforms/linux64GccDPInt32Opt/lib/libOpenFOAM.so",
+      "sha256": "76896d1b09765345e4741c0393faad1b18c63e0effead970c3128e787eee453f",
+      "match": true
+    },
+    {
+      "source": "/usr/lib/openfoam/openfoam2412/platforms/linux64GccDPInt32Opt/lib/libfiniteVolume.so",
+      "local_copy": "/tmp/tbm-foam-runtime2412/foam/platforms/linux64GccDPInt32Opt/lib/libfiniteVolume.so",
+      "sha256": "e39325da1f92e17ebadc6569c597bb32c6384f1803019e3170a79a19eab61d44",
+      "match": true
+    },
+    {
+      "source": "/usr/lib/openfoam/openfoam2412/platforms/linux64GccDPInt32Opt/lib/libincompressibleTurbulenceModels.so",
+      "local_copy": "/tmp/tbm-foam-runtime2412/foam/platforms/linux64GccDPInt32Opt/lib/libincompressibleTurbulenceModels.so",
+      "sha256": "279c6b23f89f35829601d80f7c1e6ff47d7fc652c1da1dc6d23c8e294b3674c2",
+      "match": true
+    },
+    {
+      "source": "/usr/lib/openfoam/openfoam2412/platforms/linux64GccDPInt32Opt/lib/libsampling.so",
+      "local_copy": "/tmp/tbm-foam-runtime2412/foam/platforms/linux64GccDPInt32Opt/lib/libsampling.so",
+      "sha256": "3758ff1d42f2b0c361e5c86f6adc2338eeba064411a11da69cabbc49e8a4709f",
+      "match": true
+    },
+    {
+      "source": "/usr/lib/openfoam/openfoam2412/platforms/linux64GccDPInt32Opt/lib/sys-openmpi/libPstream.so",
+      "local_copy": "/tmp/tbm-foam-runtime2412/foam/platforms/linux64GccDPInt32Opt/lib/sys-openmpi/libPstream.so",
+      "sha256": "f876e2b7ad6f50ff3dbb6c0de8ca7bce3a85e1dd540d3454e87092669c5f5466",
+      "match": true
+    },
+    {
+      "source": "/usr/bin/orterun",
+      "local_copy": "/tmp/tbm-foam-runtime2412/mpi-prefix/bin/orterun",
+      "sha256": "e3a009cd4ab8b41ef23019df3a1388944294b330b7c51ad17be18a0120b36daa",
+      "match": true
+    },
+    {
+      "source": "/lib/x86_64-linux-gnu/libmpi.so.40",
+      "local_copy": "/tmp/tbm-foam-runtime2412/system-libs/libmpi.so.40",
+      "sha256": "9055018b12757e830591aa0283e485e471f1f2a06d3bc0dd5fb35ab00386c172",
+      "match": true
+    },
+    {
+      "source": "/lib/x86_64-linux-gnu/libc.so.6",
+      "local_copy": "/tmp/tbm-foam-runtime2412/system-libs/libc.so.6",
+      "sha256": "c1e50a701d3245c8c45a1ba40151efe414ac41d2c9ae604087b4875e0d85c4fb",
+      "match": true
+    },
+    {
+      "source": "/lib/x86_64-linux-gnu/libm.so.6",
+      "local_copy": "/tmp/tbm-foam-runtime2412/system-libs/libm.so.6",
+      "sha256": "3a51627ed6b9bf776b69103c82ece3a32099db77821c9d92d5270a76c2aeaf58",
+      "match": true
+    },
+    {
+      "source": "/lib64/ld-linux-x86-64.so.2",
+      "local_copy": "/tmp/tbm-foam-runtime2412/ld-linux-x86-64.so.2",
+      "sha256": "854a9eb45875e00f48e1e89d40251317931d2d82555ab612d6090beba0c9f972",
+      "match": true
+    }
+  ],
+  "all_matched": true,
+  "OpenFOAM": "2412 _45e7c4a0-20241224",
+  "MPI": "copied OpenMPI4.1.6, not host OpenMPI5",
+  "MPI_four_rank_read_test": "foamDictionary -parallel: value100; Finalising parallel run; exit0",
+  "arithmetic": "scalar64,label32; copied libc2.39+loader; no global library replacement",
+  "only_new_temporary_files": true,
+  "tmpfs_free_bytes": 17048965120
+}

@@ -26,6 +26,8 @@ for m in models:
  if m!='B00':
   b=next(q for q in area if q['model']=='B00' and q['region']=='ALL' and q['mask']=='common_water');d5=float(com['low_fraction_lt_0p5_percent'])-float(b['low_fraction_lt_0p5_percent']);d2=float(com['low_fraction_lt_0p2_percent'])-float(b['low_fraction_lt_0p2_percent'])
   thresholdnotes.append(f'{m}の共通水領域でのB00との差は、0.5 m/s未満が{d5:+.3f}ポイント、0.2 m/s未満が{d2:+.3f}ポイント。'+('しきい値によって差の方向が変わるため、一つのしきい値だけで改善とまとめない。' if d5*d2<0 else 'どちらも100反復の予備値として扱う。'))
+global_rows=[]
+for q in csv.DictReader((O/'all-five-comparison100.csv').open()):global_rows.append('| '+q['model']+' | '+f(q['global_common_low_fraction_lt_0p5_percent'],3)+' | '+f(q['model_water_low_fraction_lt_0p5_percent'],3)+' | '+f(q['left_spread_percent'],3)+' | '+f(float(q['total_pressure_loss_Pa'])/1000,3)+' |')
 resources=[]
 for m in models:
  s=S[m];t=float(re.search(r'real_seconds ([\d.]+)',s['solver_time']).group(1));resources.append(f"| {m} | {t/60:.1f}分 | {s['sampled_peak_solver_sum_RSS_GiB']:.2f} GiB | {sum(p.stat().st_size for p in (R/m/'100').rglob('*') if p.is_file())/1024**2:.1f} MiB |")
@@ -151,6 +153,18 @@ B00・C01では出口境界面に逆流がなくても、管入口内部には�
 
 時間は純ソルバーと評価断面の書出しを含み、分割・再構成・事後処理は別。RSSは共有ページを重複して数える可能性があり、コンテナー全体の最大メモリは[resource-summary.json](resource-summary.json)を参照する。容量の事前・実測値と圧縮検証は付属ログに保存した。
 
+## 全5ケースを同じ評価面で確認
+
+I01・I02も100反復までの計算・保存・検査を完了した。以下は全5ケースに共通する同じ水領域にそろえた表であり、形状と入口配分は、それぞれB00に対して一つずつ変更した別ケースである。
+
+| ケース | 全5共通水域の低速面積率 % | 各モデル水域の低速面積率 % | 左6出口の偏り % | 全圧損失 kPa |
+|---|---:|---:|---:|---:|
+{chr(10).join(global_rows)}
+
+[同一評価面での全5ケースCSV](all-five-comparison100.csv)。I02は低速域低減の継続確認候補だが、全圧損失はB00より約7.3 Pa増えている。出口流量の偏りの差は小さく、最適案と判断した結果ではない。
+
+各モデル自身の水領域で見ると、C02はB00とほぼ同程度である。共通水域と各モデル水域の両方の結果を使い、隔壁の移動で評価領域が変わる影響を考慮する。
+
 ## 入口配分I01/I02と、次の比較
 
 {inlet}
@@ -159,10 +173,10 @@ B00・C01では出口境界面に逆流がなくても、管入口内部には�
 - I02：I01と逆。ほか16入口は0.0127777778 kg/s。左・中央・右の合計はそれぞれ0.0766667 kg/sのまま。
 - B00と同じ形状・メッシュ・元の一様初期場を用い、変更を入口配分だけにする。IN番号と同番号のOUTが一対一につながるとは仮定しない。
 - 入口配分の結果は[inlet-comparison/README.md](inlet-comparison/README.md)に別に整理する。
-- I01/I02では、一時的な並列メッシュと再構成にRAM一時領域/tmpを使用する。OpenFOAM・MPI・主要ライブラリの同一性は`native-runtime-validation.json`に記録した。最終場は元の作業ディスクへSHA検証して保存し、精度設定は全ケース12桁、計算は64bit浮動小数点のままとする。
+- I01/I02では、一時的な並列メッシュと再構成にRAM一時領域/tmpを使用した。OpenFOAM・MPI・主要ライブラリの同一性は`native-runtime-validation.json`に記録した。最終場は元の作業ディスクへSHA検証して保存した。保存精度は全ケース12桁、計算は64bit浮動小数点で統一した。再接続後に全5ケースの最終35場ファイルも保存時のSHAと一致することを確認した。
 - E01/E02のCAD変更・計算は実行していない。
 
-次に構造3ケースを**100→200反復**まで同条件で継続し、150〜200反復の流量、低速面積、圧損の傾向が保持されるかを確認することを提案する。時間の目安は今回の21〜100の実測から各80反復時間×100/80に、書出しと再構成を加える。200反復も到達しただけでは収束と扱わない。必要ならその時点の指標の傾きを見て次の区間を決める。今回200反復へは進めていない。既存100反復の保存場も残して200へ進めるため、次段階では計算時間だけでなく追加容量の確保を先に行う。必要容量の見積もりは`inlet-capacity-decision.json`にも記録した。
+次に構造3ケースを**100→200反復**まで同条件で継続し、150〜200反復の流量、低速面積、圧損の傾向が保持されるかを確認することを提案する。時間の目安は今回の21〜100の実測から各80反復時間×100/80に、書出しと再構成を加える。200反復も到達しただけでは収束と扱わない。必要ならその時点の指標の傾きを見て次の区間を決める。今回200反復へは進めていない。追加計算前に保存領域を増やす必要があり、元データと全100反復場を保持したまま進める場合は追加2 GiB以上を目安に再見積もりする。既存100反復の保存場も残して200へ進めるため、次段階では計算時間だけでなく追加容量の確保を先に行う。必要容量の見積もりは`inlet-capacity-decision.json`にも記録した。
 
 暫定的な判定目安は、直近50反復で出口流量の範囲/平均が各1%程度以内、圧損が1%程度以内、低速面積率が0.5ポイント程度以内かを見て、差が変動幅より大きく同じ方向を保つこと。この数値は研究チームが決める実務上の目安であり、収束・検証を保証する普遍的な基準ではない。格子、二次精度、非定常化の検証は、構造感度を見た後の段階として残す。
 
@@ -172,7 +186,8 @@ B00・C01では出口境界面に逆流がなくても、管入口内部には�
 
 ## 再利用用ファイル
 
-- [ゼミ用スライド](seminar-comparison.pptx)、[画像と表のHTML](report.html)
+- [構造比較のゼミ用スライド](seminar-comparison.pptx)、[画像と表のHTML](report.html)
+- [入口配分の4枚のスライド](inlet-comparison/inlet-comparison.pptx)、[入口配分の考察](inlet-comparison/README.md)
 - [100反復の一覧](comparison100.csv)、[B00との差の反復履歴集計](paired-differences-against-B00.csv)
 - 各モデルの`boundary-history.csv`、`18-outlet-statistics.csv`、`residuals.csv`、`native-boundary-validation100.csv`
 - 各モデルの`surfaces/*.npz`（リポジトリに保存、配布ZIPからは容量節約のため除外）：固定評価点に対応する20/100反復のp・U・有効点。CSVに面積定義を保存。

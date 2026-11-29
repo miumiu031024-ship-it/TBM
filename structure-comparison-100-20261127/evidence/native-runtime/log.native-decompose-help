@@ -1,0 +1,42 @@
+
+Usage: decomposePar [OPTIONS]
+Options:
+  -allRegions       Use all regions in regionProperties
+  -case <dir>       Case directory (instead of current directory)
+  -cellDist         Write cell distribution as a labelList - for use with
+                    'manual' decomposition method and as a volScalarField for
+                    visualization.
+  -constant         Include 'constant/' dir in the times list
+  -copyUniform      Copy any uniform/ directories too
+  -copyZero         Copy 0/ directory to processor*/ rather than decompose the
+                    fields
+  -decomposeParDict <file>
+                    Alternative decomposePar dictionary file
+  -dry-run          Test without writing the decomposition. Changes -cellDist
+                    to only write VTK output.
+  -fields           Use existing geometry decomposition and convert fields only
+  -force            Remove existing processor*/ subdirs before decomposing the
+                    geometry
+  -ifRequired       Only decompose geometry if the number of domains has changed
+  -latestTime       Select the latest time
+  -no-fields        Suppress conversion of fields (volume, finite-area,
+                    lagrangian)
+  -no-sets          Skip decomposing cellSets, faceSets, pointSets
+  -noZero           Exclude '0/' dir from the times list
+  -region <name>    Use specified mesh region. Eg, -region gas
+  -regions <wordRes>
+                    Use specified mesh region. Eg, -regions gas
+                    Or from regionProperties.  Eg, -regions '(gas "solid.*")'
+  -time <ranges>    List of ranges. Eg, ':10,20 40:70 1000:', 'none', etc
+  -verbose          Additional verbosity (can be used multiple times)
+  -doc              Display documentation in browser
+  -help             Display short help and exit
+  -help-compat      Display compatibility options and exit
+  -help-full        Display full help and exit
+
+Decompose a mesh and fields of a case for parallel execution
+
+Using: OpenFOAM-2412 (2412) - visit www.openfoam.com
+Build: _45e7c4a0-20241224
+Arch:  LSB;label=32;scalar=64
+

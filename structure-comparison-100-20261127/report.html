@@ -209,23 +209,76 @@ C02の共通水領域でのB00との差は、0.5 m/s未満が+0.168ポイント�
 </tbody>
 </table>
 <p>時間は純ソルバーと評価断面の書出しを含み、分割・再構成・事後処理は別。RSSは共有ページを重複して数える可能性があり、コンテナー全体の最大メモリは<a href="resource-summary.json">resource-summary.json</a>を参照する。容量の事前・実測値と圧縮検証は付属ログに保存した。</p>
+<h2>全5ケースを同じ評価面で確認</h2>
+<p>I01・I02も100反復までの計算・保存・検査を完了した。以下は全5ケースに共通する同じ水領域にそろえた表であり、形状と入口配分は、それぞれB00に対して一つずつ変更した別ケースである。</p>
+<table>
+<thead>
+<tr>
+<th>ケース</th>
+<th style="text-align: right;">全5共通水域の低速面積率 %</th>
+<th style="text-align: right;">各モデル水域の低速面積率 %</th>
+<th style="text-align: right;">左6出口の偏り %</th>
+<th style="text-align: right;">全圧損失 kPa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B00</td>
+<td style="text-align: right;">4.068</td>
+<td style="text-align: right;">4.770</td>
+<td style="text-align: right;">1.377</td>
+<td style="text-align: right;">3.340</td>
+</tr>
+<tr>
+<td>C01</td>
+<td style="text-align: right;">4.388</td>
+<td style="text-align: right;">5.033</td>
+<td style="text-align: right;">1.400</td>
+<td style="text-align: right;">3.342</td>
+</tr>
+<tr>
+<td>C02</td>
+<td style="text-align: right;">4.236</td>
+<td style="text-align: right;">4.768</td>
+<td style="text-align: right;">1.525</td>
+<td style="text-align: right;">3.332</td>
+</tr>
+<tr>
+<td>I01</td>
+<td style="text-align: right;">4.278</td>
+<td style="text-align: right;">5.001</td>
+<td style="text-align: right;">1.505</td>
+<td style="text-align: right;">3.347</td>
+</tr>
+<tr>
+<td>I02</td>
+<td style="text-align: right;">3.890</td>
+<td style="text-align: right;">4.589</td>
+<td style="text-align: right;">1.348</td>
+<td style="text-align: right;">3.347</td>
+</tr>
+</tbody>
+</table>
+<p><a href="all-five-comparison100.csv">同一評価面での全5ケースCSV</a>。I02は低速域低減の継続確認候補だが、全圧損失はB00より約7.3 Pa増えている。出口流量の偏りの差は小さく、最適案と判断した結果ではない。</p>
+<p>各モデル自身の水領域で見ると、C02はB00とほぼ同程度である。共通水域と各モデル水域の両方の結果を使い、隔壁の移動で評価領域が変わる影響を考慮する。</p>
 <h2>入口配分I01/I02と、次の比較</h2>
-<p>構造3ケースの100反復保存後の作業ディスク空きは1.30 GiB。通常の一時メッシュも同じディスクに置く方法では約1.68 GiBが必要だが、独立したRAM一時領域/tmpに15.9 GiBの空きを確認した。既存OpenFOAM・MPIの実行ファイルをハッシュ一致で再利用し、並列メッシュと再構成の一時データを/tmpに置く。最終結果はSHA確認して作業ディスクに保存する。この方法の必要空き見積もりは約1.24 GiB（資料保存と250 MiBの最終余裕を含む）。条件を満たすため、構造比較の後にI01/I02を順番に実行する。</p>
+<p>独立したRAM一時領域/tmpを並列メッシュ・再構成の一時データに使用し、I01/I02とも元の一様初期場から100反復まで実行した。20反復時の健全性確認を通過し、全100反復保存場と全評価断面履歴をSHA確認して作業ディスクに保存した。元のCAD・メッシュ・結果は削除していない。詳細は入口配分比較の別資料にまとめた。</p>
 <ul>
 <li>I01：IN01を+10%（0.0140555556 kg/s）、IN06を−10%（0.0115000000 kg/s）。</li>
 <li>I02：I01と逆。ほか16入口は0.0127777778 kg/s。左・中央・右の合計はそれぞれ0.0766667 kg/sのまま。</li>
 <li>B00と同じ形状・メッシュ・元の一様初期場を用い、変更を入口配分だけにする。IN番号と同番号のOUTが一対一につながるとは仮定しない。</li>
 <li>入口配分の結果は<a href="inlet-comparison/README.md">inlet-comparison/README.md</a>に別に整理する。</li>
-<li>I01/I02では、一時的な並列メッシュと再構成にRAM一時領域/tmpを使用する。OpenFOAM・MPI・主要ライブラリの同一性は<code>native-runtime-validation.json</code>に記録した。最終場は元の作業ディスクへSHA検証して保存し、精度設定は全ケース12桁、計算は64bit浮動小数点のままとする。</li>
+<li>I01/I02では、一時的な並列メッシュと再構成にRAM一時領域/tmpを使用した。OpenFOAM・MPI・主要ライブラリの同一性は<code>native-runtime-validation.json</code>に記録した。最終場は元の作業ディスクへSHA検証して保存した。保存精度は全ケース12桁、計算は64bit浮動小数点で統一した。再接続後に全5ケースの最終35場ファイルも保存時のSHAと一致することを確認した。</li>
 <li>E01/E02のCAD変更・計算は実行していない。</li>
 </ul>
-<p>次に構造3ケースを<strong>100→200反復</strong>まで同条件で継続し、150〜200反復の流量、低速面積、圧損の傾向が保持されるかを確認することを提案する。時間の目安は今回の21〜100の実測から各80反復時間×100/80に、書出しと再構成を加える。200反復も到達しただけでは収束と扱わない。必要ならその時点の指標の傾きを見て次の区間を決める。今回200反復へは進めていない。既存100反復の保存場も残して200へ進めるため、次段階では計算時間だけでなく追加容量の確保を先に行う。必要容量の見積もりは<code>inlet-capacity-decision.json</code>にも記録した。</p>
+<p>次に構造3ケースを<strong>100→200反復</strong>まで同条件で継続し、150〜200反復の流量、低速面積、圧損の傾向が保持されるかを確認することを提案する。時間の目安は今回の21〜100の実測から各80反復時間×100/80に、書出しと再構成を加える。200反復も到達しただけでは収束と扱わない。必要ならその時点の指標の傾きを見て次の区間を決める。今回200反復へは進めていない。追加計算前に保存領域を増やす必要があり、元データと全100反復場を保持したまま進める場合は追加2 GiB以上を目安に再見積もりする。既存100反復の保存場も残して200へ進めるため、次段階では計算時間だけでなく追加容量の確保を先に行う。必要容量の見積もりは<code>inlet-capacity-decision.json</code>にも記録した。</p>
 <p>暫定的な判定目安は、直近50反復で出口流量の範囲/平均が各1%程度以内、圧損が1%程度以内、低速面積率が0.5ポイント程度以内かを見て、差が変動幅より大きく同じ方向を保つこと。この数値は研究チームが決める実務上の目安であり、収束・検証を保証する普遍的な基準ではない。格子、二次精度、非定常化の検証は、構造感度を見た後の段階として残す。</p>
 <h2>ゼミでの説明の例</h2>
 <p>「隔壁の角度を変えることで、出口付近への流れの向きと流量配分が変わるかをOpenFOAMで調べた。今回は既存の500万セル前後のメッシュを使い、同じ条件で100反復まで進めた。流量分配・内部の低速面積・全圧損失に違いが見える一方、同じ基準形状でも反復に伴って出口の大小関係が変わった。したがって、現段階では構造に対する起動途中の応答を示す結果として整理し、追加反復で差が持続するかを確認した後、有望案をSTAR-CCM+で検証する。」</p>
 <h2>再利用用ファイル</h2>
 <ul>
-<li><a href="seminar-comparison.pptx">ゼミ用スライド</a>、<a href="report.html">画像と表のHTML</a></li>
+<li><a href="seminar-comparison.pptx">構造比較のゼミ用スライド</a>、<a href="report.html">画像と表のHTML</a></li>
+<li><a href="inlet-comparison/inlet-comparison.pptx">入口配分の4枚のスライド</a>、<a href="inlet-comparison/README.md">入口配分の考察</a></li>
 <li><a href="comparison100.csv">100反復の一覧</a>、<a href="paired-differences-against-B00.csv">B00との差の反復履歴集計</a></li>
 <li>各モデルの<code>boundary-history.csv</code>、<code>18-outlet-statistics.csv</code>、<code>residuals.csv</code>、<code>native-boundary-validation100.csv</code></li>
 <li>各モデルの<code>surfaces/*.npz</code>（リポジトリに保存、配布ZIPからは容量節約のため除外）：固定評価点に対応する20/100反復のp・U・有効点。CSVに面積定義を保存。</li>

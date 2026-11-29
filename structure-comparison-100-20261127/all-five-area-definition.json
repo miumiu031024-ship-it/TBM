@@ -1,0 +1,15 @@
+{
+  "evaluation": "r46.4mm equal-area hemisphere, fixed pre-run100000 points",
+  "mask": "intersection of structure-group and inlet-group masks, each already intersected across saved iterations",
+  "points": 95916,
+  "area_mm2": 12974.985718210834,
+  "source_surface_NPZ_SHA256": {
+    "B00": "a3bcf754ceb8e418376ee5f7286733a26926b4b38665231bd2b5cbbe7629ecaf",
+    "C01": "f7e9c102448e2fcfcd004e25fe1b6bdb321c3e4e10b1aa71d590b2300d20dd8b",
+    "C02": "c97dd8130a3ff8ff236b6c4e8d75630a1baf6ff1cb3016e465a800ef1854b894",
+    "I01": "8543788359b9f7d98d65a3997b7516af57c82fb910ceb158a92d125e851d567f",
+    "I02": "a3710e7fef18443603311ffe6801684d9d6eaeadacc0203dfcaf4bd4628935c2"
+  },
+  "model_inputs_unchanged": true,
+  "no_new_CFD_or_CAD": true
+}

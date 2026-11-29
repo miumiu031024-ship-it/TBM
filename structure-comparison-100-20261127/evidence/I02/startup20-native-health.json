@@ -1,0 +1,13 @@
+{
+  "case": "I02",
+  "completed_iterations": 20,
+  "all_twenty_iteration_equations_observed": true,
+  "all_initial_residuals_finite": true,
+  "inlet_kg_s": 0.2300000000004933,
+  "outlet_kg_s": 0.23044659582807941,
+  "global_mass_imbalance_percent": 0.1941720989500639,
+  "native_worker_count": 4,
+  "summed_worker_RSS_GiB": 8.574806213378906,
+  "go_to100": true,
+  "note": "Uninterrupted cold-start loop; health20 observed before completion of100. No convergence or design benefit inferred."
+}

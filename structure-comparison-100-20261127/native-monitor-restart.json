@@ -1,0 +1,10 @@
+{
+  "UTC": "2026-11-27T16:54:26.323526+00:00",
+  "old_monitor_PIDs": [
+    330334
+  ],
+  "reason": "proc cwd symlink permission denied across exec sandboxes; match native executable and explicit -case argument instead",
+  "previous_resource_rows_preserved": true,
+  "CFD_processes_not_restarted": true,
+  "stage": "I01 early iterations"
+}

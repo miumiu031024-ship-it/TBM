@@ -1,0 +1,12 @@
+{
+  "removed_only_new_tmpfs_duplicates": [
+    "/tmp/tbm-inlet-cases-20261127/I01/processor3",
+    "/tmp/tbm-inlet-cases-20261127/I01/processor2",
+    "/tmp/tbm-inlet-cases-20261127/I01/processor1",
+    "/tmp/tbm-inlet-cases-20261127/I01/processor0",
+    "/tmp/tbm-inlet-cases-20261127/I01/100",
+    "/tmp/tbm-inlet-cases-20261127/I01/postProcessing"
+  ],
+  "permanent_native100_and_all_sample_histories_preserved": true,
+  "all_copied_files_SHA256_rechecked": true
+}

@@ -4,15 +4,15 @@
     "B00": true,
     "C01": true,
     "C02": true,
-    "I01": false,
-    "I02": false
+    "I01": true,
+    "I02": true
   },
   "CFD_execution_status": {
     "B00": "completed100",
     "C01": "completed100",
     "C02": "completed100",
-    "I01": "started",
-    "I02": "prepared-only"
+    "I01": "completed100",
+    "I02": "completed100"
   },
   "B_C_additional_iterations": [
     21,

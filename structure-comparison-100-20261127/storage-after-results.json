@@ -1,0 +1,18 @@
+{
+  "checked_date_JST": "2026-11-29",
+  "full100_saved_bytes": {
+    "B00": 369247214,
+    "C01": 365743785,
+    "C02": 365578687,
+    "I01": 369257210,
+    "I02": 369249793
+  },
+  "total_full100_saved_bytes": 1839076689,
+  "workspace_free_bytes": 476606464,
+  "all_five_native100_in_workspace": true,
+  "final_states_not_dependent_on_tmpfs": true,
+  "originals_unchanged": true,
+  "new_CFD_this_recheck": false,
+  "estimated_additional_global200_fields_three_models_bytes": 1218548793.0,
+  "additional_capacity_recommendation": "2 GiB or more before further CFD; retain every original and100 state"
+}

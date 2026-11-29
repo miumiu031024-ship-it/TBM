@@ -1,0 +1,17 @@
+model,metric,region,comparison,endpoint_difference,window_median_difference,window_min_difference,window_max_difference,window_direction
+I01,low_fraction_lt_0p5_percentage_points,ALL,"paired iterations50..100 against B00,common-region water mask",0.23094924226166746,0.28357705631687047,0.23094924226166746,0.33927056827820135,higher at every saved point
+I01,low_fraction_lt_0p5_percentage_points,Water_Xminus,"paired iterations50..100 against B00,common-region water mask",0.923693137695671,1.1341807332325171,0.923693137695671,1.356929742101606,higher at every saved point
+I01,low_fraction_lt_0p5_percentage_points,Water_Center,"paired iterations50..100 against B00,common-region water mask",0.0,0.0,0.0,0.0,sign changes or tie
+I01,low_fraction_lt_0p5_percentage_points,Water_Xplus,"paired iterations50..100 against B00,common-region water mask",0.0,0.0,0.0,0.0,sign changes or tie
+I01,outlet_spread_percentage_points,Water_Xminus,paired iterations50..100 against B00,0.12800171655324744,-0.04536296172559218,-0.12109490508135012,0.12800171655324744,sign changes or tie
+I01,outlet_spread_percentage_points,Water_Center,paired iterations50..100 against B00,-3.263327344288358e-05,-0.0001177557134885987,-0.0001866489020846962,-6.128058116477986e-06,lower at every saved point
+I01,outlet_spread_percentage_points,Water_Xplus,paired iterations50..100 against B00,1.5540407465319817e-05,0.00011774281811227638,-3.0505464937213844e-05,0.0002470611064104844,sign changes or tie
+I01,total_pressure_loss_Pa,ALL,paired iterations50..100 against B00,7.316828807127422,6.500206366160455,-0.7985711222131613,10.524166597855583,sign changes or tie
+I02,low_fraction_lt_0p5_percentage_points,ALL,"paired iterations50..100 against B00,common-region water mask",-0.18087617646157117,-0.2457667821412879,-0.30452599200874797,-0.18087617646157117,lower at every saved point
+I02,low_fraction_lt_0p5_percentage_points,Water_Xminus,"paired iterations50..100 against B00,common-region water mask",-0.723423386602362,-0.9829566354681809,-1.2179670576695134,-0.723423386602362,lower at every saved point
+I02,low_fraction_lt_0p5_percentage_points,Water_Center,"paired iterations50..100 against B00,common-region water mask",0.0,0.0,0.0,0.0,sign changes or tie
+I02,low_fraction_lt_0p5_percentage_points,Water_Xplus,"paired iterations50..100 against B00,common-region water mask",0.0,0.0,0.0,0.0,sign changes or tie
+I02,outlet_spread_percentage_points,Water_Xminus,paired iterations50..100 against B00,-0.029001656243395013,0.04266501041947168,-0.029001656243395013,0.11645868208757015,sign changes or tie
+I02,outlet_spread_percentage_points,Water_Center,paired iterations50..100 against B00,-4.5736048825406606e-06,1.2545047175543944e-05,-1.3823380868721591e-05,4.345389422585888e-05,sign changes or tie
+I02,outlet_spread_percentage_points,Water_Xplus,paired iterations50..100 against B00,-7.932840522473228e-05,-7.591441347276628e-05,-9.812524324726013e-05,4.9729525738229086e-05,sign changes or tie
+I02,total_pressure_loss_Pa,ALL,paired iterations50..100 against B00,7.340421476587835,7.425441567072539,1.0303432811915627,10.164950967129698,higher at every saved point

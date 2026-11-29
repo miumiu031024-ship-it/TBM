@@ -1,0 +1,37 @@
+[
+  {
+    "region": "left",
+    "from_iteration": 1,
+    "to_iteration": 2,
+    "from_sign": -1,
+    "to_sign": 1
+  },
+  {
+    "region": "left",
+    "from_iteration": 2,
+    "to_iteration": 3,
+    "from_sign": 1,
+    "to_sign": -1
+  },
+  {
+    "region": "left",
+    "from_iteration": 95,
+    "to_iteration": 98,
+    "from_sign": -1,
+    "to_sign": 1
+  },
+  {
+    "region": "right",
+    "from_iteration": 1,
+    "to_iteration": 2,
+    "from_sign": -1,
+    "to_sign": 1
+  },
+  {
+    "region": "right",
+    "from_iteration": 2,
+    "to_iteration": 3,
+    "from_sign": 1,
+    "to_sign": -1
+  }
+]
