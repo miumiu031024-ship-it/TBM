@@ -1,0 +1,17 @@
+{
+  "/workspace/TBM/structure-comparison-100-20261127/B00/summary100.json": "5a90ec3da44d56d3ebc1f496097df6cca2e97a743f03ac91fa1a7f4fee060847",
+  "/workspace/TBM/structure-comparison-100-20261127/B00/boundary-history.csv": "26fcbe63116bddf8ae58caff4ac56d0e82cdba14296e5d64b6674e040b88f94d",
+  "/workspace/TBM/structure-comparison-100-20261127/ports.csv": "7072ca80fc63ceefcb8c3861578ed059d7e121664193c80d712b397a0529c317",
+  "/workspace/TBM/structure-comparison-100-20261127/root-reverse-diagnostics100.csv": "50b26eafad3f683e09416485614736f27dacb053a458c2cdda88ee0881934678",
+  "/workspace/TBM/structure-comparison-100-20261127/B00/native-boundary-validation100.csv": "acf16b9f8853b4ff36632411d1540751ee9a85853af4f2b978727a7f2800fe64",
+  "/workspace/TBM/structure-comparison-100-20261127/sampling-manifest.json": "b3fc1b6a0a9e11bca97b49398ca5530c2871d042320d0bc16167005c875af173",
+  "/workspace/TBM/structure-comparison-100-20261127/evidence/B00/case-metadata.json": "e5d52aca5333e3d9a79a2b3c1f408e53df7d22213ca97205814c919b362e8ba4",
+  "/workspace/TBM/a01-cfd-comparison-20261120/B00/summary.json": "3e5d6f63bb7012a11cadee78991bdf87cd8ef9f5ea757012abf6f92af59c9b5f",
+  "/workspace/TBM/a01-cfd-comparison-20261120/B00/18-outlets.csv": "c25b652c81f85e02c7815bda85c15dfacd57686e319c1d8ae3e3dea47d283d21",
+  "/workspace/TBM/a01-cfd-comparison-20261120/B00/case-metadata.json": "abd8399325e5830f22e865f53118d5d6b4c234885768b149427d18ec27854036",
+  "/workspace/TBM/cfd-steady-ramp-20261121/outlet-snapshots.csv": "3323504b9678c6c1e2f23b749c5d0ac2f5992e7816836ec264c61390dd36ec75",
+  "/workspace/TBM/cfd-steady-ramp-20261121/cases/F01_upwind_long/case-metadata.json": "922c30fe39191edfb6cd36711e3bbe2b7a6d3001d80d9e51870c314748b730a2",
+  "/workspace/TBM/cfd-steady-ramp-20261121/cases/F02_second_order_restore/case-metadata.json": "7c1e610be918e0032a3f219922c96dceea12eaf04f44032cf2d6b49480e4339e",
+  "/workspace/TBM/cfd-steady-ramp-20261121/F02_second_order_restore/boundary-history.csv": "8015493ffcd26c519213286eb75b7fa983c2a4f6cba2a3313abf2a2f4187c029",
+  "/workspace/TBM/cfd-cause-diagnosis-20261121/baseline-pipe-sections.csv": "e3b4cc893d93e8cc9ac4c832e624be7e445acc9c2f4bf724bebe0e6967ca5335"
+}

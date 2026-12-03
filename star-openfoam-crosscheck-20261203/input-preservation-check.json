@@ -1,0 +1,9 @@
+{
+  "verified_UTC": "2026-12-03T13:51:08.967224+00:00",
+  "source_small_files_checked": 15,
+  "all_original_inputs_unchanged": true,
+  "large_native_U_matches_preexisting_validation": true,
+  "CFD_executed": false,
+  "CAD_changed": false,
+  "mesh_changed": false
+}

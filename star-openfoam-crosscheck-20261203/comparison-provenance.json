@@ -1,0 +1,34 @@
+{
+  "date_JST": "2026-12-03",
+  "STAR_source": "user-supplied numerical list and explanatory text; outlet-order screenshot viewed; no STAR SIM/CAD/mesh/time-series export provided",
+  "STAR_total_kg_s": 0.23000198,
+  "STAR_mass_imbalance_percent": 0.0008608695652107702,
+  "STAR_inlet_static_kPa_approx": 3.3,
+  "STAR_OUT01_boundary_max_Uz_m_s": -0.04619,
+  "STAR_analysis_surfaces_radii_mm": [
+    45.05,
+    46.4,
+    47.75
+  ],
+  "STAR_surface_components": "sphere-derived plus cylindrical pieces per user; details unavailable",
+  "OF_existing_spherical_radii_mm": [
+    45.2,
+    46.4,
+    47.6
+  ],
+  "OF_spherical_inner_radius_mm": 44.9,
+  "OF_spherical_outer_radius_mm": 47.9,
+  "OF_pipe_bore_mm": 3,
+  "OF_pipe_length_mm": 10,
+  "OF_latest100_static_inlet_kPa": 3.3580024440084086,
+  "OF_latest100_total_pressure_loss_kPa": 3.3400554060211607,
+  "OpenFOAM_CAD_hash_matches_between_old500_and_latest100": true,
+  "coordinate_correspondence_not_yet_confirmed": true,
+  "regional_stats_are_label_based_provisional": true,
+  "all_cases_unconverged": true,
+  "new_CFD_executed": false,
+  "CAD_modified": false,
+  "mesh_modified": false,
+  "new_sampling_of_native_U": "read-only boundary values from saved100; no equation solve",
+  "old_data_changed": false
+}

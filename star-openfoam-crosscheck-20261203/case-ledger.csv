@@ -1,0 +1,6 @@
+case,domain,actual_cells,iteration_label,velocity_convection,history,source
+STAR_reported,"3 regions,18 outlets",not supplied,about10000,not supplied,unconverged user report,User message2026-12-03; screenshot v02 label; no native case file inspected
+OF_latest100,"3 regions,18 outlets",5037651,100,upwind,uniform0; existing20 reused and21..100 continued; separate newer mesh,/workspace/TBM/structure-comparison-100-20261127/B00/summary100.json
+OF_old500,"3 regions,18 outlets",5037665,500,linearUpwind after100upwind,"older mesh, same B00 CAD hash",/workspace/TBM/a01-cfd-comparison-20261120/B00/summary.json
+OF_oldside2000,"left region only,6 outlets",1264925,2000,upwind,"extracted oldB00; second-order history before500, upwind500..2000",/workspace/TBM/cfd-steady-ramp-20261121/cases/F01_upwind_long/case-metadata.json
+OF_oldside2600,"left region only,6 outlets",1264925,2600,linearUpwind,continued oldside2000;600 further second-order iterations; not converged,/workspace/TBM/cfd-steady-ramp-20261121/cases/F02_second_order_restore/case-metadata.json
