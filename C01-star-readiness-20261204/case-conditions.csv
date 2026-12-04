@@ -1,0 +1,9 @@
+case,iteration,cells,scope,velocity_convection,pressure_relaxation,velocity_relaxation,initial_iteration,converged,source
+B00_latest100,100,5037651,3 water regions,upwind,0.2,0.3,20,False,structure-comparison-100-20261127/evidence/B00/case-metadata.json
+C01_latest100,100,4997954,3 water regions,upwind,0.2,0.3,20,False,structure-comparison-100-20261127/evidence/C01/case-metadata.json
+C02_latest100,100,4997775,3 water regions,upwind,0.2,0.3,20,False,structure-comparison-100-20261127/evidence/C02/case-metadata.json
+B00_old500,500,5037665,3 water regions,upwind to 100; linearUpwind thereafter,0.2,0.3,0,False,a01-cfd-comparison-20261120/README.md
+S00_reference,600,1264925,Water_Xminus only,linearUpwind,0.2,0.3,500,False,cfd-cause-diagnosis-20261121/cases/S00_reference/case-metadata.json
+S10_pressure1,600,1264925,Water_Xminus only,linearUpwind,1,0.3,500,False,cfd-cause-diagnosis-20261121/cases/S10_pressure1/case-metadata.json
+S20_velocity015,600,1264925,Water_Xminus only,linearUpwind,0.2,0.15,500,False,cfd-cause-diagnosis-20261121/cases/S20_velocity015/case-metadata.json
+S30_upwind,600,1264925,Water_Xminus only,upwind,0.2,0.3,500,False,cfd-cause-diagnosis-20261121/cases/S30_upwind/case-metadata.json

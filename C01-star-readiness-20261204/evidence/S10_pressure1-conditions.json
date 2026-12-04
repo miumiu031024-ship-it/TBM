@@ -1,0 +1,11 @@
+{
+  "changes": {
+    "p_relaxation": 1
+  },
+  "original_region_cell_count": 1264925,
+  "new_internal_boundary_faces": 0,
+  "initial_iteration": 500,
+  "end_iteration": 600,
+  "monitor_points": 1359,
+  "purpose": "One-factor numerical sensitivity, not physical time"
+}

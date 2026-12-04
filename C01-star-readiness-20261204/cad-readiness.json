@@ -1,0 +1,60 @@
+{
+  "B00": {
+    "file": "/workspace/TBM/cad-proposals-20261120/water/B00_baseline_water.step",
+    "sha256": "3a2441db330b9844da737732f17a30f84786b96a2d9e901f5270de7dd00a50fc",
+    "schema": "STEP AP214 AUTOMOTIVE_DESIGN",
+    "units": "mm",
+    "SI_UNIT_milli_metre": true,
+    "readback_valid": true,
+    "water_solids": 3,
+    "individual_solids_valid": true,
+    "disconnected_regions_min_separation_mm": 0.9999999999999929,
+    "volume_mm3": 42266.50891414117,
+    "bbox_mm": {
+      "xmin": -47.9,
+      "xmax": 47.9,
+      "ymin": -47.9,
+      "ymax": 47.9,
+      "zmin": -10.0,
+      "zmax": 47.9
+    },
+    "ports_count": 36,
+    "inlets": 18,
+    "outlets": 18,
+    "max_port_center_difference_vs_baseline_mm": 1.2527419059741846e-11,
+    "bore_mm": 3,
+    "straight_pipe_length_mm": 10,
+    "identical_CAD_to_existing_OpenFOAM100_input": true,
+    "STAR_native_import_tested": false,
+    "CAD_geometry_modified_this_task": false
+  },
+  "C01": {
+    "file": "/workspace/TBM/cad-proposals-20261120/water/C01_partition_yaw_plus1_water.step",
+    "sha256": "5dff9f7a55adc06ebf8471f6e496022c8ac8ee9e4856c76036d74ade27637429",
+    "schema": "STEP AP214 AUTOMOTIVE_DESIGN",
+    "units": "mm",
+    "SI_UNIT_milli_metre": true,
+    "readback_valid": true,
+    "water_solids": 3,
+    "individual_solids_valid": true,
+    "disconnected_regions_min_separation_mm": 0.9999999999981869,
+    "volume_mm3": 42266.51361790449,
+    "bbox_mm": {
+      "xmin": -47.9,
+      "xmax": 47.9,
+      "ymin": -47.9,
+      "ymax": 47.9,
+      "zmin": -10.0,
+      "zmax": 47.9
+    },
+    "ports_count": 36,
+    "inlets": 18,
+    "outlets": 18,
+    "max_port_center_difference_vs_baseline_mm": 1.2527419059741846e-11,
+    "bore_mm": 3,
+    "straight_pipe_length_mm": 10,
+    "identical_CAD_to_existing_OpenFOAM100_input": true,
+    "STAR_native_import_tested": false,
+    "CAD_geometry_modified_this_task": false
+  }
+}
